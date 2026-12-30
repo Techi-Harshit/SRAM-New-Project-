@@ -19,7 +19,7 @@ const NEWS_ITEMS = [
     id: '02',
     tag: 'INDUSTRY INSIGHTS',
     title: 'Expanding clean energy & EV capabilities',
-    meta: 'SRAM India Csepel EV · Mobility & Energy',
+    meta: 'SRAM India EV Limited · Mobility & Energy',
     summary:
       'Through Csepel EV and Elpro Automotive Vehicles, the group is advancing practical electric mobility solutions designed for efficiency and long-term reliability.',
     image: '/images/home/advance-2.webp',

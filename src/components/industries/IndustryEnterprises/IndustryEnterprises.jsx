@@ -24,7 +24,7 @@ export default function IndustryEnterprises({ industry }) {
               key={ent.name}
               className="sram-ind-ent-item"
               data-viewport-reveal="item"
-              style={{ '--reveal-delay': `${Math.min(idx, 3) * 65}ms` }}
+              style={{ '--reveal-delay': `${Math.min(idx, 3) * 65}ms`, '--item-index': idx }}
             >
               <div className="sram-ind-ent-meta">
                 <span className="sram-ind-ent-label">

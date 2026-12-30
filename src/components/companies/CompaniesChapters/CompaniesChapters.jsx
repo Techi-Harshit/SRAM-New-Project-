@@ -48,7 +48,7 @@ const CHAPTERS = [
       ' Enable covers the systems that move people, energy and goods across India, from electric mobility and LNG to field technology and commodity trade. ',
     enterprises: [
       {
-        name: 'SRAM India Csepel EV',
+        name: 'SRAM India EV Limited',
         sector: 'Clean Energy & Mobility',
         accent: 'navy',
         overview:
@@ -106,13 +106,6 @@ const CHAPTERS = [
         accent: 'navy',
         overview:
           'Developing clean, science-backed agricultural nutrition solutions for healthier crops and sustainable farming.',
-      },
-      {
-        name: 'Snowhill Resorts',
-        sector: 'Hospitality',
-        accent: 'orange',
-        overview:
-          'Curating serene destination resorts and hospitality experiences rooted in nature and regional culture.',
       },
     ],
   },

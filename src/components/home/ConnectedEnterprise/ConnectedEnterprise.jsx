@@ -16,7 +16,7 @@ const SECTORS = [
   {
     id: 'metals',
     label: 'Metals & Rare Earth',
-    companies: 'SRAM India Logam · Nestenviron, Cambodia',
+    companies: 'SRAM India Logam',
     description:
       'Vipul Enterprises manufactures 99.99% pure lead ingots at its factory in Kala Amb, Himachal Pradesh, and SRAM India Logam handles marketing and quality control. ',
     icon: '/icons/sector-metals.svg',
@@ -25,7 +25,7 @@ const SECTORS = [
   {
     id: 'energy',
     label: 'Clean Energy & Mobility',
-    companies: 'SRAM India Csepel EV · Elpro Automotive Vehicles',
+    companies: 'SRAM India EV Limited · Elpro Automotive Vehicles',
     description:
       ' SRAM India EV is set up to manufacture electric buses, scooters and rickshaws, and an LNG station is being set up in Kala Amb. ',
     icon: '/icons/sector-energy.svg',
@@ -61,7 +61,7 @@ const SECTORS = [
   {
     id: 'hospitality',
     label: 'Hospitality',
-    companies: 'Snowhill Resorts',
+    companies: '',
     description:
       'Sneh Basera is an eco-friendly resort on the banks of the Ganga in Haridwar, offering Ayurveda-based rejuvenation. ',
     icon: '/icons/sector-hospitality.svg',

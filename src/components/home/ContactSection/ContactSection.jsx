@@ -3,7 +3,7 @@ import { useRevealOnScroll } from '../../../hooks/useScroll';
 import './ContactSection.css';
 
 const CONVERSATION_PATHS = [
-  { num: '01', label: 'Business & partnerships' },
+  { num: '01', label: 'Business & partnerships', to: '/companies' },
   { num: '02', label: 'Careers & talent', to: '/careers#register-interest-panel' },
   { num: '03', label: 'General enquiries' },
 ];

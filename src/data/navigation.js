@@ -102,8 +102,7 @@ export const COMPANIES_MENU = [
   [
     { name: 'SRAM India Developers', sector: 'Construction & Engineering', accent: 'orange' },
     { name: 'SRAM India Logam', sector: 'Metals & Rare Earth', accent: 'green' },
-    { name: 'Nestenviron, Cambodia', sector: 'Metals & Rare Earth', accent: 'green' },
-    { name: 'SRAM India Csepel EV', sector: 'Clean Energy & Mobility', accent: 'navy' },
+    { name: 'SRAM India EV Limited', sector: 'Clean Energy & Mobility', accent: 'navy' },
   ],
   // Column 2
   [
@@ -116,7 +115,6 @@ export const COMPANIES_MENU = [
   [
     { name: 'SRAM India Ayush', sector: 'Health & Agri-Sciences', accent: 'navy' },
     { name: 'Smart Anti-Toxic Nutrient Tech.', sector: 'Health & Agri-Sciences', accent: 'navy' },
-    { name: 'Snowhill Resorts', sector: 'Hospitality', accent: 'orange' },
-    { name: 'OM Charitable Trust', sector: 'Social Welfare', accent: 'green' },
+    { name: 'Sneh Basera', sector: 'Social Welfare', accent: 'green' },
   ],
 ];

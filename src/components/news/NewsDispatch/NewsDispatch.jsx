@@ -36,7 +36,7 @@ const DISPATCHES = [
     context:
       'Coverage across clean mobility, electric vehicles, and industrial innovation.',
     whyItMatters:
-      'Highlighting how SRAM India Csepel EV and Elpro Automotive Vehicles advance sustainable transport.',
+      'Highlighting how SRAM India EV Limited and Elpro Automotive Vehicles advance sustainable transport.',
     fullBody:
       'Industry publications and regional media continue to spotlight SRAM India Group’s investments in electric mobility platforms, battery efficiency, and clean industrial supply chains.',
     date: 'February 2026',
