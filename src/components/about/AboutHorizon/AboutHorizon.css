@@ -1,0 +1,343 @@
+.sram-about-horizon {
+  background-color: var(--color-navy-900);
+  color: var(--color-white);
+  width: 100%;
+}
+
+.sram-about-horizon-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 56px var(--gutter-desktop) 56px;
+}
+
+.sram-about-horizon-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.sram-about-horizon-top-label {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-navy-muted);
+}
+
+.sram-about-horizon-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(36px, 4.2vw, 60px);
+  line-height: 1.06;
+  color: var(--color-white);
+  margin-bottom: 10px;
+}
+
+.sram-about-horizon-sublabel {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-navy-muted);
+  margin-bottom: 28px;
+}
+
+/* Horizontal Expanding Accordion on Desktop & Tablet */
+.sram-about-horizon-accordion {
+  display: flex;
+  gap: 2px;
+  height: 410px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.sram-about-horizon-panel {
+  position: relative;
+  flex: 1 1 0%;
+  min-width: 180px;
+  height: 100%;
+  overflow: hidden;
+  background-color: #07152b;
+  text-align: left;
+  cursor: pointer;
+  transition: flex 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-about-horizon-panel:not(.is-active):hover {
+  flex: 1.25 1 0%;
+}
+
+.sram-about-horizon-panel.is-active {
+  flex: 2.2 1 0%;
+  cursor: default;
+}
+
+.sram-about-horizon-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-about-horizon-panel:hover .sram-about-horizon-bg,
+.sram-about-horizon-panel.is-active .sram-about-horizon-bg {
+  transform: scale(1.03);
+}
+
+.sram-about-horizon-shade {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 27, 63, 0.76);
+  pointer-events: none;
+  transition: background 0.45s ease;
+}
+
+.sram-about-horizon-panel.is-active .sram-about-horizon-shade {
+  background: linear-gradient(
+    180deg,
+    rgba(7, 21, 43, 0.32) 0%,
+    rgba(7, 21, 43, 0.72) 55%,
+    rgba(7, 21, 43, 0.88) 100%
+  );
+}
+
+.sram-about-horizon-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sram-about-horizon-top {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sram-about-horizon-num {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #f4d3a3;
+}
+
+.sram-about-horizon-name {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.08;
+  color: var(--color-white);
+}
+
+.sram-about-horizon-details {
+  max-width: 520px;
+}
+
+.sram-about-horizon-collapsed {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sram-about-horizon-collapsed-text {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(18px, 1.8vw, 24px);
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.sram-about-horizon-closing {
+  padding-top: 8px;
+  max-width: 680px;
+}
+
+.sram-about-horizon-explore {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: #f4d3a3;
+}
+
+.sram-about-horizon-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.12;
+  color: var(--color-white);
+  margin-bottom: 10px;
+}
+
+.sram-about-horizon-desc {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sram-about-horizon-footer {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--color-navy-muted);
+}
+
+/* Tablet (768px) & Phone (390px) — Vertical Accordion Stack matching Figma */
+@media (max-width: 1024px) {
+  .sram-about-horizon-inner {
+    padding: 44px var(--gutter-tablet) 48px;
+  }
+
+  .sram-about-horizon-heading {
+    margin-bottom: 24px;
+  }
+
+  .sram-about-horizon-accordion {
+    flex-direction: column;
+    height: auto;
+    gap: 2px;
+    margin-bottom: 20px;
+  }
+
+  .sram-about-horizon-panel {
+    flex: none;
+    width: 100%;
+    height: 140px;
+    transition: height 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .sram-about-horizon-panel.is-active {
+    flex: none;
+    height: 280px;
+  }
+
+  .sram-about-horizon-content {
+    padding: 18px 20px 22px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sram-about-horizon-inner {
+    padding: 52px var(--gutter-tablet) 56px;
+  }
+
+  .sram-about-horizon-header {
+    margin-bottom: 18px;
+  }
+
+  .sram-about-horizon-heading {
+    max-width: 900px;
+    font-size: clamp(46px, 6vw, 62px);
+    line-height: 1.04;
+    margin-bottom: 12px;
+  }
+
+  .sram-about-horizon-sublabel {
+    margin-bottom: 26px;
+  }
+
+  .sram-about-horizon-accordion {
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .sram-about-horizon-panel {
+    min-width: 0;
+    height: 132px;
+  }
+
+  .sram-about-horizon-panel.is-active {
+    height: 300px;
+  }
+
+  .sram-about-horizon-content {
+    padding: 22px 26px 24px;
+  }
+
+  .sram-about-horizon-title {
+    font-size: clamp(27px, 3vw, 34px);
+  }
+
+  .sram-about-horizon-desc {
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-about-horizon-inner {
+    padding: 36px var(--gutter-mobile) 40px;
+  }
+
+  .sram-about-horizon-name {
+    font-size: 26px;
+  }
+
+  .sram-about-horizon-title {
+    font-size: 26px;
+    margin-bottom: 8px;
+  }
+
+  .sram-about-horizon-desc {
+    font-size: 13.5px;
+    line-height: 21px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sram-about-horizon-accordion {
+    gap: 12px;
+  }
+
+  .sram-about-horizon-panel,
+  .sram-about-horizon-panel.is-active,
+  .sram-about-horizon-panel:not(.is-active):hover {
+    position: relative;
+    flex: none;
+    min-width: 0;
+    height: auto;
+    overflow: visible;
+    transition: none;
+  }
+
+  .sram-about-horizon-media {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .sram-about-horizon-content {
+    height: auto;
+    min-height: 140px;
+    gap: 24px;
+  }
+
+  .sram-about-horizon-panel.is-active .sram-about-horizon-content {
+    min-height: 280px;
+  }
+
+  .sram-about-horizon-bg {
+    transition: none;
+  }
+
+  .sram-about-horizon-shade {
+    transition: none;
+  }
+
+  .sram-about-horizon-panel:not(.is-active):hover .sram-about-horizon-bg {
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) and ((hover: none) or (pointer: coarse)) {
+  .sram-about-horizon-panel.is-active .sram-about-horizon-bg {
+    transform: none;
+  }
+}

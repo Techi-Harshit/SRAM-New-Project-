@@ -1,0 +1,42 @@
+:root {
+  /* Brand Colors */
+  --color-navy-900: #0f1c4d;
+  --color-navy-800: #14193a;
+  --color-navy-700: #1a3078;
+  --color-navy-600: #292d78;
+  --color-navy-muted: #c9d0e8;
+
+  --color-orange-500: #f26a1b;
+  --color-orange-600: #d9580e;
+  --color-copper-500: #b9743f;
+  --color-green-500: #1e9448;
+
+  /* Surfaces & Neutrals */
+  --color-white: #ffffff;
+  --color-cream-50: #f8f7f3;
+  --color-cream-100: #f7f5ef;
+  --color-border-warm: #ded6c8;
+  --color-border-muted: #d5d0c7;
+  --color-text-dark: #14193a;
+  --color-text-body: #4a4f63;
+  --color-text-muted: #6c7286;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter-desktop: 40px;
+  --gutter-tablet: 24px;
+  --gutter-mobile: 16px;
+
+  /* Shadows */
+  --shadow-header: 0px 4px 14px rgba(0, 0, 0, 0.07);
+  --shadow-cta: 0px 6px 8px rgba(242, 106, 27, 0.28);
+  --shadow-megamenu: 0px 16px 40px rgba(15, 28, 77, 0.12);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+}

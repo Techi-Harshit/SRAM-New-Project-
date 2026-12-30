@@ -1,0 +1,264 @@
+.sram-sust-page {
+  background-color: var(--color-white);
+  width: 100%;
+}
+
+.sram-sust-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 32px var(--gutter-desktop) 72px;
+}
+
+.sram-sust-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 18px;
+}
+
+.sram-sust-breadcrumb a:hover {
+  color: var(--color-navy-700);
+}
+
+.sram-sust-header {
+  margin-bottom: 32px;
+}
+
+.sram-sust-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(44px, 6vw, 86px);
+  line-height: 0.98;
+  color: var(--color-navy-700);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Feature Split with Overlapping Dark Navy Card */
+.sram-sust-feature {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 52px;
+  margin-bottom: 36px;
+}
+
+.sram-sust-feature-media {
+  width: 78%;
+  height: 360px;
+  overflow: hidden;
+  background-color: var(--color-navy-700);
+}
+
+.sram-sust-feature-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-sust-feature:hover .sram-sust-feature-media img {
+  transform: scale(1.03);
+}
+
+.sram-sust-feature-card {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40%;
+  min-width: 320px;
+  background-color: var(--color-navy-900);
+  padding: 32px 30px;
+  color: var(--color-white);
+  box-shadow: 0 16px 40px rgba(15, 28, 77, 0.18);
+}
+
+.sram-sust-card-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(26px, 2.3vw, 34px);
+  line-height: 1.12;
+  color: var(--color-white);
+  margin-bottom: 12px;
+}
+
+.sram-sust-card-desc {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--color-navy-muted);
+}
+
+/* 3-Tile Asymmetric Editorial Mosaic */
+.sram-sust-mosaic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.sram-sust-mosaic-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sram-sust-tile {
+  position: relative;
+  overflow: hidden;
+  background-color: #102345;
+}
+
+.sram-sust-tile.is-tall {
+  height: 556px;
+}
+
+.sram-sust-tile.is-stacked {
+  height: 270px;
+}
+
+.sram-sust-tile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-sust-tile:hover .sram-sust-tile-img {
+  transform: scale(1.04);
+}
+
+.sram-sust-tile-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 15, 31, 0.05) 35%,
+    rgba(8, 15, 31, 0.88) 100%
+  );
+  pointer-events: none;
+}
+
+.sram-sust-tile-content {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sram-sust-tile-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(26px, 2.4vw, 34px);
+  line-height: 1.1;
+  color: var(--color-white);
+}
+
+.sram-sust-tile-desc {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 440px;
+}
+
+/* Closing Statement */
+.sram-sust-closing {
+  padding-top: 8px;
+}
+
+.sram-sust-closing-text {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(32px, 3.6vw, 52px);
+  line-height: 1.1;
+  color: var(--color-navy-700);
+}
+
+/* Tablet (768px) */
+@media (max-width: 1024px) {
+  .sram-sust-inner {
+    padding: 28px var(--gutter-tablet) 56px;
+  }
+
+  .sram-sust-feature {
+    padding-bottom: 44px;
+  }
+
+  .sram-sust-feature-media {
+    width: 82%;
+    height: 300px;
+  }
+
+  .sram-sust-feature-card {
+    width: 52%;
+    min-width: 280px;
+    padding: 24px;
+  }
+
+  .sram-sust-tile.is-tall {
+    height: 456px;
+  }
+
+  .sram-sust-tile.is-stacked {
+    height: 220px;
+  }
+}
+
+/* Mobile (390px) */
+@media (max-width: 640px) {
+  .sram-sust-inner {
+    padding: 22px var(--gutter-mobile) 44px;
+  }
+
+  .sram-sust-header {
+    margin-bottom: 22px;
+  }
+
+  .sram-sust-feature {
+    flex-direction: column;
+    padding-bottom: 0;
+    margin-bottom: 24px;
+  }
+
+  .sram-sust-feature-media {
+    width: 100%;
+    height: 210px;
+  }
+
+  .sram-sust-feature-card {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    padding: 22px 20px;
+  }
+
+  .sram-sust-mosaic {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 32px;
+  }
+
+  .sram-sust-mosaic-right {
+    gap: 14px;
+  }
+
+  .sram-sust-tile.is-tall,
+  .sram-sust-tile.is-stacked {
+    height: 260px;
+  }
+
+  .sram-sust-tile-content {
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+  }
+}

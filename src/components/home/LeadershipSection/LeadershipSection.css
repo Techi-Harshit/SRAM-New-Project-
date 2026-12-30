@@ -1,0 +1,264 @@
+.sram-leadership {
+  background-color: var(--color-cream-100);
+  width: 100%;
+  overflow: hidden;
+}
+
+.sram-leadership-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 32px var(--gutter-desktop) 32px;
+}
+
+.sram-leadership-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(32px, 3.4vw, 48px);
+  line-height: 1.05;
+  color: var(--color-navy-700);
+  margin-bottom: 16px;
+  transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-leadership-stage {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 28px;
+  align-items: center;
+  min-height: 310px;
+}
+
+/* 3-Phase Figma Reveal: Portrait -> Composition -> Vision */
+.sram-leadership-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-leadership.phase-portrait .sram-leadership-copy,
+.sram-leadership.phase-portrait .sram-leadership-heading,
+.sram-leadership.phase-portrait .sram-leadership-controls,
+.sram-leadership.phase-portrait .sram-leadership-tabs {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.sram-leadership.phase-composition .sram-leadership-copy {
+  opacity: 0.25;
+  transform: translateY(8px);
+}
+
+.sram-leadership.phase-vision .sram-leadership-copy,
+.sram-leadership.phase-vision .sram-leadership-heading,
+.sram-leadership.phase-vision .sram-leadership-controls,
+.sram-leadership.phase-vision .sram-leadership-tabs {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sram-leadership-count {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--color-copper-500);
+  margin-bottom: 14px;
+}
+
+.sram-leadership-quote {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(30px, 4.2vw, 60px);
+  line-height: 1.06;
+  color: var(--color-navy-700);
+  margin-bottom: 20px;
+}
+
+.sram-leadership-perspective {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: var(--color-navy-700);
+  margin-bottom: 22px;
+  max-width: 580px;
+}
+
+.sram-leadership-author {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  color: var(--color-navy-700);
+  white-space: pre-wrap;
+}
+
+.sram-leadership-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 320px;
+  overflow: hidden;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+}
+
+.sram-leadership.phase-portrait .sram-leadership-visual {
+  transform: scale(1.16) translateX(-6%);
+}
+
+.sram-leadership.phase-composition .sram-leadership-visual,
+.sram-leadership.phase-vision .sram-leadership-visual {
+  transform: scale(1) translateX(0);
+}
+
+.sram-leadership-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.sram-leadership-controls {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.sram-leadership-explore {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  color: var(--color-copper-500);
+  letter-spacing: 0.04em;
+}
+
+.sram-leadership-arrows {
+  display: flex;
+  gap: 24px;
+}
+
+.sram-leadership-arrows button {
+  font-size: 28px;
+  color: var(--color-navy-700);
+  line-height: 1;
+  cursor: pointer;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.sram-leadership-arrows button:hover {
+  color: var(--color-orange-500);
+  transform: scale(1.08);
+}
+
+.sram-leadership-tabs {
+  margin-top: 24px;
+  padding-bottom: 6px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.sram-leadership-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: #777777;
+  text-align: left;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.sram-leadership-tab.is-active,
+.sram-leadership-tab:hover {
+  color: var(--color-navy-700);
+}
+
+.sram-leadership-tab-bar {
+  width: 100%;
+  max-width: 245px;
+  height: 3px;
+  background-color: transparent;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color var(--transition-fast);
+}
+
+.sram-leadership-tab.is-active .sram-leadership-tab-bar {
+  background-color: var(--color-copper-500);
+  transform: scaleX(1);
+}
+
+@media (max-width: 1024px) {
+  .sram-leadership-inner {
+    padding: 48px var(--gutter-tablet) 40px;
+  }
+
+  .sram-leadership-stage {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .sram-leadership-visual {
+    order: -1;
+    height: 340px;
+  }
+
+  .sram-leadership.phase-portrait .sram-leadership-visual {
+    transform: scale(1.05);
+  }
+
+  .sram-leadership-tabs {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-leadership-inner {
+    padding: 40px var(--gutter-mobile) 32px;
+  }
+
+  .sram-leadership-heading {
+    margin-bottom: 20px;
+  }
+
+  .sram-leadership-visual {
+    height: 260px;
+    border-radius: 8px;
+  }
+
+  .sram-leadership-count {
+    margin-bottom: 10px;
+  }
+
+  .sram-leadership-quote {
+    font-size: 34px;
+    margin-bottom: 16px;
+  }
+
+  .sram-leadership-perspective {
+    font-size: 14.5px;
+    margin-bottom: 16px;
+  }
+
+  .sram-leadership-author {
+    font-size: 15px;
+  }
+
+  .sram-leadership-controls {
+    margin-top: 24px;
+  }
+
+  .sram-leadership-tabs {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .sram-leadership-tab {
+    font-size: 14px;
+    gap: 8px;
+  }
+}

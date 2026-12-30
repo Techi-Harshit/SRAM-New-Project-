@@ -1,0 +1,33 @@
+.sram-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-desktop);
+}
+
+.section-index {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-copper-500);
+}
+
+@media (max-width: 1024px) {
+  .sram-container {
+    padding-inline: var(--gutter-tablet);
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-container {
+    padding-inline: var(--gutter-mobile);
+  }
+}
+
+@media (max-width: 767px) {
+  .sram-touch-target {
+    min-height: 44px;
+  }
+}

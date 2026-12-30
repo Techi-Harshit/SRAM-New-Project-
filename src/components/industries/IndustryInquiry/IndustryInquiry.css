@@ -1,0 +1,121 @@
+.sram-ind-inq {
+  background-color: var(--color-white);
+  width: 100%;
+}
+
+.sram-ind-inq-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 52px var(--gutter-desktop) 64px;
+}
+
+.sram-ind-inq-eyebrow {
+  --reveal-distance: 8px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 12px;
+}
+
+.sram-ind-inq-lead {
+  --reveal-delay: 55ms;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(28px, 3vw, 42px);
+  color: var(--color-navy-700);
+  margin-bottom: 14px;
+}
+
+.sram-ind-inq-list {
+  --reveal-distance: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.sram-ind-inq-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(20px, 2vw, 28px);
+  color: var(--color-navy-700);
+  border-bottom: 1px solid transparent;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.sram-ind-inq-link:hover {
+  color: var(--color-orange-500);
+  border-bottom-color: var(--color-orange-500);
+}
+
+.sram-ind-inq-tail {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.5vw, 34px);
+  color: var(--color-navy-700);
+  margin-bottom: 24px;
+}
+
+.sram-ind-inq-tail span {
+  color: var(--color-copper-500);
+}
+
+.sram-ind-inq-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--color-navy-700);
+  transition: color var(--transition-fast);
+}
+
+.sram-ind-inq-cta:hover {
+  color: var(--color-orange-500);
+}
+
+@media (max-width: 1024px) {
+  .sram-ind-inq-inner {
+    padding: 44px var(--gutter-tablet) 52px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-ind-inq-inner {
+    padding: 36px var(--gutter-mobile) 44px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sram-ind-inq-inner { padding: 46px var(--gutter-tablet) 56px; }
+  .sram-ind-inq-lead { font-size: clamp(32px, 4vw, 40px); line-height: 1.12; margin-bottom: 22px; }
+  .sram-ind-inq-list { gap: 0; margin-bottom: 28px; border-top: 1px solid #e4e8f2; }
+  .sram-ind-inq-link {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 14px;
+    border-bottom-color: #e4e8f2;
+    font-size: 23px;
+    line-height: 1.2;
+  }
+
+  .sram-ind-inq-tail { margin-bottom: 16px; line-height: 1.18; }
+}
+
+@media (max-width: 767px) {
+  .sram-ind-inq-inner { padding: 34px var(--gutter-mobile) 42px; }
+  .sram-ind-inq-eyebrow { font-size: 10px; letter-spacing: 0.09em; margin-bottom: 9px; }
+  .sram-ind-inq-lead { font-size: 29px; line-height: 1.12; margin-bottom: 14px; }
+  .sram-ind-inq-list { gap: 2px; margin-bottom: 20px; }
+  .sram-ind-inq-link { align-items: baseline; max-width: 100%; font-size: 20px; line-height: 1.35; }
+  .sram-ind-inq-link > span:last-child { flex-shrink: 0; }
+  .sram-ind-inq-tail { font-size: 24px; line-height: 1.18; margin-bottom: 10px; }
+  .sram-ind-inq-cta { font-size: 12px; }
+}

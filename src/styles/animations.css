@@ -1,0 +1,160 @@
+@keyframes sramFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sramFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sramMegaMenuDrop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sramHeroZoom {
+  from {
+    transform: scale(1.04);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes sramProgressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes sramOrbitPulse {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.015);
+  }
+}
+
+.sram-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Figma-style staggered entrance for child cards, tiles, and rows */
+.sram-stagger {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger, 0) * 95ms);
+}
+
+.sram-reveal.is-visible .sram-stagger {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sram-stagger-scale {
+  opacity: 0;
+  transform: scale(0.96) translateY(16px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger, 0) * 95ms);
+}
+
+.sram-reveal.is-visible .sram-stagger-scale {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* Directional Left & Right Figma Entrances */
+.sram-stagger-left,
+.sram-stagger-right {
+  opacity: 0;
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger, 0) * 90ms);
+  will-change: opacity, transform;
+}
+
+.sram-stagger-left {
+  transform: translateX(-60px);
+}
+
+.sram-stagger-right {
+  transform: translateX(60px);
+}
+
+.sram-reveal.is-visible .sram-stagger-left,
+.sram-reveal.is-visible .sram-stagger-right {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@media (max-width: 767px) {
+  .sram-stagger-left,
+  .sram-stagger-right {
+    transform: translateY(16px);
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sram-main :is(.sram-stagger-left, .sram-stagger-right) {
+    transform: translateY(16px);
+  }
+}
+
+.sram-animate-swap {
+  animation: sramFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .sram-reveal,
+  .sram-reveal :is(.sram-stagger, .sram-stagger-scale, .sram-stagger-left, .sram-stagger-right) {
+    opacity: 1;
+    transform: none;
+    transition-delay: 0ms;
+  }
+}

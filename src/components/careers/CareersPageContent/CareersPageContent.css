@@ -1,0 +1,708 @@
+.sram-careers-page {
+  width: 100%;
+  background-color: var(--color-white);
+}
+
+.sram-cp-container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-desktop);
+}
+
+.sram-cp-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 601;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 18px;
+}
+
+.sram-cp-breadcrumb a {
+  color: var(--color-copper-500);
+  transition: color var(--transition-fast);
+}
+
+.sram-cp-breadcrumb a:hover {
+  color: var(--color-navy-700);
+}
+
+/* CAREERS V3 Top Section */
+.sram-cp-v3 {
+  background-color: var(--color-white);
+  padding-top: 28px;
+  padding-bottom: 52px;
+}
+
+.sram-cp-v3-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(36px, 4.2vw, 58px);
+  line-height: 1.04;
+  color: var(--color-navy-700);
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.sram-cp-v3-title span + span {
+  --reveal-delay: 75ms;
+}
+
+.sram-cp-v3-gallery {
+  display: grid;
+  grid-template-columns: 1.75fr 1fr;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.sram-cp-v3-img-wide,
+.sram-cp-v3-img-side {
+  height: clamp(220px, 28vw, 340px);
+  overflow: hidden;
+  background-color: #1f2e45;
+}
+
+.sram-cp-v3-photo {
+  --reveal-duration: 740ms;
+  --reveal-start-opacity: 0.4;
+  --reveal-transform: scale(1.04);
+  height: 100%;
+}
+
+.sram-cp-v3-img-wide .sram-cp-v3-photo {
+  --reveal-delay: 90ms;
+}
+
+.sram-cp-v3-img-side .sram-cp-v3-photo {
+  --reveal-delay: 170ms;
+}
+
+.sram-cp-v3-img-wide img,
+.sram-cp-v3-img-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sram-cp-v3-img-wide:hover img,
+  .sram-cp-v3-img-side:hover img {
+    transform: scale(1.04);
+  }
+}
+
+.sram-cp-v3-narrative {
+  margin-bottom: 36px;
+}
+
+.sram-cp-v3-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.12;
+  color: var(--color-navy-700);
+  margin-bottom: 8px;
+}
+
+.sram-cp-v3-sub {
+  --reveal-delay: 65ms;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 21px;
+  color: var(--color-text-muted);
+  margin-bottom: 22px;
+}
+
+.sram-cp-v3-flow-box {
+  border-left: 1px solid rgba(185, 116, 63, 0.55);
+  padding: 6px 0 6px 18px;
+}
+
+.sram-cp-v3-flow {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(22px, 2.2vw, 32px);
+  line-height: 1.18;
+  color: var(--color-navy-700);
+  margin-bottom: 6px;
+}
+
+.sram-cp-v3-flow-sub {
+  --reveal-delay: 65ms;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 19px;
+  color: var(--color-text-muted);
+}
+
+/* Find Your Next Role Block */
+.sram-cp-v3-roles .sram-cp-v3-heading {
+  margin-bottom: 14px;
+}
+
+.sram-cp-v3-search-row {
+  border-bottom: 1px solid rgba(185, 116, 63, 0.35);
+  transition: border-color var(--transition-fast);
+}
+
+.sram-cp-v3-search-row:focus-within {
+  border-bottom-color: var(--color-navy-700);
+}
+
+.sram-cp-v3-search-row input {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  outline: none;
+  padding: 13px 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--color-text-dark);
+}
+
+.sram-cp-v3-search-row input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.sram-cp-v3-vacancy-row {
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(185, 116, 63, 0.35);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+}
+
+.sram-cp-v3-action-row {
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(185, 116, 63, 0.35);
+}
+
+.sram-cp-v3-register-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 44px;
+  padding: 8px 13px 8px 16px;
+  border-radius: 6px;
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.sram-cp-v3-box-arrow {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 12px;
+  transition: transform var(--transition-fast);
+}
+
+.sram-cp-v3-register-btn:hover,
+.sram-cp-v3-register-btn.is-open {
+  background: var(--color-navy-700);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sram-cp-v3-register-btn:hover .sram-cp-v3-box-arrow {
+    transform: translate(2px, -2px);
+  }
+}
+
+/* Registration panel */
+.sram-cp-expand-wrap {
+  padding-block: clamp(16px, 2.3vw, 32px);
+  padding-inline: var(--gutter-desktop);
+  border-top: 1px solid var(--color-border-warm);
+  background: var(--color-cream-50);
+}
+
+.sram-cp-panel-shell {
+  max-width: calc(var(--container-max) - 2 * var(--gutter-desktop));
+  margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid var(--color-border-warm);
+  border-top: 3px solid var(--color-copper-500);
+  border-radius: 14px;
+  background: var(--color-white);
+  box-shadow: 0 12px 36px rgba(22, 35, 69, 0.07);
+}
+
+.sram-cp-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: clamp(16px, 2vw, 26px) clamp(16px, 3vw, 32px);
+  background: linear-gradient(115deg, var(--color-navy-900), #253864);
+  color: var(--color-white);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sram-cp-hero > div {
+    animation: sramCareerPanelIn 440ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .sram-cp-submit-bar:hover .sram-cp-submit-arrow {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes sramCareerPanelIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sram-cp-title {
+  margin-bottom: 6px;
+  color: inherit;
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 3.2vw, 44px);
+  font-weight: 600;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.sram-cp-title:focus {
+  outline: none;
+}
+
+.sram-cp-hero:has(.sram-cp-title:focus-visible) {
+  box-shadow: inset 0 0 0 2px #95acd3;
+}
+
+.sram-cp-subtitle {
+  max-width: 700px;
+  color: #e3e9f6;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.sram-cp-close-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 6px;
+  color: var(--color-white);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.sram-cp-close-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.sram-cp-close-btn:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 3px;
+}
+
+.sram-cp-stepper {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 7px clamp(12px, 2vw, 24px);
+  border-bottom: 1px solid var(--color-border-warm);
+}
+
+.sram-cp-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 7px;
+  color: var(--color-navy-700);
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  transition: background-color var(--transition-fast);
+}
+
+.sram-cp-step:hover,
+.sram-cp-step[aria-current="step"] {
+  background: #edf1f8;
+}
+
+.sram-cp-step-number {
+  display: grid;
+  flex: 0 0 26px;
+  height: 26px;
+  place-items: center;
+  border: 1px solid #d4deed;
+  border-radius: 50%;
+  font-size: 11px;
+}
+
+.sram-cp-step[aria-current="step"] .sram-cp-step-number {
+  border-color: var(--color-navy-700);
+  background: var(--color-navy-700);
+  color: var(--color-white);
+}
+
+.sram-cp-form {
+  display: grid;
+  gap: 12px;
+  padding: 12px clamp(10px, 2vw, 22px) clamp(12px, 2vw, 22px);
+  background: var(--color-cream-50);
+}
+
+.sram-cp-required {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.sram-cp-group {
+  min-width: 0;
+  padding: clamp(14px, 1.8vw, 22px);
+  border: 1px solid var(--color-border-warm);
+  border-radius: 10px;
+  background: var(--color-white);
+}
+
+.sram-cp-group-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: var(--color-navy-700);
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 2.3vw, 29px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.sram-cp-group-label::before {
+  width: 3px;
+  height: 0.8em;
+  border-radius: 2px;
+  background: var(--color-copper-500);
+  content: '';
+}
+
+.sram-cp-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+
+.sram-cp-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sram-cp-field label,
+.sram-cp-field-label {
+  color: var(--color-navy-700);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sram-cp-field input:not([type="file"]),
+.sram-cp-field select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #cfd7e4;
+  border-radius: 6px;
+  background: var(--color-white);
+  color: var(--color-text-dark);
+  font: inherit;
+  font-size: 14px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.sram-cp-field input:focus,
+.sram-cp-field select:focus {
+  outline: none;
+  border-color: var(--color-navy-700);
+  box-shadow: 0 0 0 3px #e4eafa;
+}
+
+.sram-cp-form [aria-invalid="true"] {
+  border-color: #b91c1c;
+}
+
+.sram-cp-dropzone {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px dashed #a9b8ce;
+  border-radius: 8px;
+  background: #f6f8fc;
+  color: var(--color-navy-700);
+  text-align: left;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.sram-cp-dropzone:hover,
+.sram-cp-dropzone.is-drag {
+  border-color: var(--color-navy-700);
+  background: #edf1f8;
+}
+
+.sram-cp-dropzone.has-file {
+  border-style: solid;
+  border-color: var(--color-green-500);
+  background: #f1f8f3;
+}
+
+.sram-cp-file-icon {
+  display: grid;
+  flex: 0 0 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #d4deed;
+  border-radius: 7px;
+  background: var(--color-white);
+}
+
+.sram-cp-file-info {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.sram-cp-file-info strong {
+  color: var(--color-navy-700);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sram-cp-remove-file {
+  min-height: 32px;
+  align-self: flex-start;
+  color: var(--color-navy-700);
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sram-cp-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--color-text-body);
+  font-size: 12px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.sram-cp-profile-decision {
+  margin-top: 14px;
+}
+
+.sram-cp-consent input {
+  margin-top: 3px;
+  accent-color: var(--color-navy-900);
+  flex-shrink: 0;
+}
+
+.sram-cp-status {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #edf1f8;
+  color: var(--color-navy-700);
+  font-size: 13px;
+}
+
+.sram-cp-status.is-error {
+  background: #fff0ef;
+  color: #991b1b;
+}
+
+.sram-cp-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.sram-cp-submit-bar {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 10px 18px;
+  border-radius: 6px;
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.sram-cp-submit-bar:hover {
+  background: var(--color-navy-700);
+}
+
+.sram-cp-submit-arrow {
+  transition: transform var(--transition-fast);
+}
+
+.sram-cp-step:focus-visible,
+.sram-cp-dropzone:focus-visible,
+.sram-cp-submit-bar:focus-visible,
+.sram-cp-v3-register-btn:focus-visible {
+  outline: 2px solid var(--color-navy-700);
+  outline-offset: 3px;
+}
+
+@media (min-width: 1024px) {
+  .sram-cp-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sram-cp-required,
+  .sram-cp-group-profile,
+  .sram-cp-group-profile .sram-cp-group-label {
+    grid-column: 1 / -1;
+  }
+
+  .sram-cp-group-profile {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+
+  .sram-cp-profile-decision {
+    margin-top: 0;
+    align-self: end;
+    padding-left: 24px;
+    border-left: 1px solid var(--color-border-warm);
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 1024px) {
+  .sram-cp-container {
+    padding-inline: var(--gutter-tablet);
+  }
+
+  .sram-cp-v3-gallery {
+    grid-template-columns: 1.55fr 1fr;
+  }
+
+  .sram-cp-expand-wrap {
+    padding-inline: var(--gutter-tablet);
+  }
+}
+
+/* Mobile (390px) */
+@media (max-width: 767px) {
+  .sram-cp-container {
+    padding-inline: var(--gutter-mobile);
+  }
+
+  .sram-cp-v3 {
+    padding-top: 22px;
+    padding-bottom: 36px;
+  }
+
+  .sram-cp-v3-title {
+    font-size: 32px;
+    margin-bottom: 18px;
+  }
+
+  .sram-cp-v3-gallery {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .sram-cp-v3-img-wide,
+  .sram-cp-v3-img-side {
+    height: 150px;
+  }
+
+  .sram-cp-v3-narrative {
+    margin-bottom: 28px;
+  }
+
+  .sram-cp-expand-wrap {
+    padding-inline: var(--gutter-mobile);
+  }
+
+  .sram-cp-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .sram-cp-close-btn {
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .sram-cp-subtitle {
+    font-size: 13px;
+  }
+
+  .sram-cp-stepper {
+    gap: 4px;
+    padding: 8px;
+  }
+
+  .sram-cp-step {
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 4px;
+    text-align: center;
+    font-size: 11px;
+  }
+
+  .sram-cp-step-number {
+    flex-basis: auto;
+    width: 23px;
+    height: 23px;
+  }
+
+  .sram-cp-grid-2 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .sram-cp-field input:not([type="file"]),
+  .sram-cp-field select {
+    font-size: 16px;
+  }
+
+  .sram-cp-submit-bar {
+    width: 100%;
+  }
+}

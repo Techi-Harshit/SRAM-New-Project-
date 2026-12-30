@@ -1,0 +1,169 @@
+.sram-ind-ent {
+  background-color: var(--color-cream-50);
+  width: 100%;
+  border-bottom: 1px solid #e4e8f2;
+}
+
+.sram-ind-ent-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 44px var(--gutter-desktop) 52px;
+}
+
+.sram-ind-ent-eyebrow {
+  --reveal-distance: 8px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 12px;
+}
+
+.sram-ind-ent-heading {
+  --reveal-delay: 55ms;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(28px, 3vw, 42px);
+  line-height: 1.12;
+  color: var(--color-navy-700);
+  max-width: 680px;
+  margin-bottom: 12px;
+}
+
+.sram-ind-ent-overview {
+  --reveal-delay: 115ms;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 24px;
+  color: #475569;
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.sram-ind-ent-timeline {
+  position: relative;
+  border-left: 1px solid var(--color-border-muted);
+  padding-left: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.sram-ind-ent-item {
+  --reveal-distance: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e4e8f2;
+}
+
+.sram-ind-ent-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.sram-ind-ent-item::before {
+  content: '';
+  position: absolute;
+  left: -33px;
+  top: 6px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--color-copper-500);
+}
+
+.sram-ind-ent-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 4px;
+}
+
+.sram-ind-ent-name {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1.15;
+  color: var(--color-navy-700);
+  margin-bottom: 4px;
+}
+
+.sram-ind-ent-focus {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: #5b6478;
+}
+
+.sram-ind-ent-action {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid #ddd7cb;
+  background-color: var(--color-white);
+  color: var(--color-navy-700);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.sram-ind-ent-action:hover {
+  border-color: var(--color-orange-500);
+  color: var(--color-orange-500);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .sram-ind-ent-inner {
+    padding: 36px var(--gutter-tablet) 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-ind-ent-inner {
+    padding: 28px var(--gutter-mobile) 36px;
+  }
+
+  .sram-ind-ent-timeline {
+    padding-left: 20px;
+  }
+
+  .sram-ind-ent-item::before {
+    left: -25px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sram-ind-ent { scroll-margin-top: 80px; }
+  .sram-ind-ent-inner { padding: 42px var(--gutter-tablet) 48px; }
+  .sram-ind-ent-heading { font-size: clamp(32px, 4vw, 40px); line-height: 1.08; }
+  .sram-ind-ent-overview { margin-bottom: 28px; }
+  .sram-ind-ent-timeline { border-left-color: var(--color-copper-500); }
+  .sram-ind-ent-meta { min-width: 0; }
+  .sram-ind-ent-action { width: 44px; height: 44px; }
+}
+
+@media (max-width: 767px) {
+  .sram-ind-ent-inner { padding: 30px var(--gutter-mobile) 34px; }
+  .sram-ind-ent-eyebrow, .sram-ind-ent-label { font-size: 10px; letter-spacing: 0.09em; }
+  .sram-ind-ent-heading { font-size: 29px; line-height: 1.1; }
+  .sram-ind-ent-overview { font-size: 14px; line-height: 1.55; margin-bottom: 24px; }
+  .sram-ind-ent-timeline { padding-left: 18px; border-left-color: var(--color-copper-500); }
+  .sram-ind-ent-item { gap: 12px; }
+  .sram-ind-ent-item::before { left: -23px; top: 3px; }
+  .sram-ind-ent-meta { min-width: 0; }
+  .sram-ind-ent-name { font-size: 24px; line-height: 1.12; }
+  .sram-ind-ent-focus { font-size: 13px; line-height: 1.5; }
+  .sram-ind-ent-action { width: 44px; height: 44px; }
+}

@@ -1,0 +1,317 @@
+.sram-contact-page {
+  width: 100%;
+  background-color: var(--color-white);
+}
+
+.sram-contact-container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-desktop);
+}
+
+/* Hero Band */
+.sram-contact-hero {
+  background-color: var(--color-white);
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+
+.sram-contact-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 22px;
+}
+
+.sram-contact-breadcrumb a {
+  color: var(--color-copper-500);
+  transition: color var(--transition-fast);
+}
+
+.sram-contact-breadcrumb a:hover {
+  color: var(--color-navy-700);
+}
+
+.sram-contact-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(48px, 5.6vw, 80px);
+  line-height: 0.96;
+  color: var(--color-navy-700);
+  margin-bottom: 14px;
+}
+
+.sram-contact-subtitle {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(24px, 2.35vw, 34px);
+  line-height: 1.18;
+  color: var(--color-navy-700);
+  max-width: 680px;
+}
+
+/* Navy Topics Band */
+.sram-contact-topics {
+  background-color: var(--color-navy-900);
+  padding-block: 34px 40px;
+}
+
+.sram-contact-topics-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.58);
+  margin-bottom: 10px;
+}
+
+.sram-contact-topics-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sram-contact-topic-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.sram-contact-topic-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 16px 0;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  color: var(--color-white);
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(20px, 1.85vw, 26px);
+  line-height: 1.25;
+  transition: color var(--transition-fast), padding-left var(--transition-fast);
+}
+
+.sram-contact-topic-arrow {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  opacity: 0.78;
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.sram-contact-topic-btn:hover,
+.sram-contact-topic-btn.is-active {
+  color: var(--color-orange-500);
+  padding-left: 6px;
+}
+
+.sram-contact-topic-btn:hover .sram-contact-topic-arrow,
+.sram-contact-topic-btn.is-active .sram-contact-topic-arrow {
+  transform: translate(3px, -3px);
+  opacity: 1;
+}
+
+/* Form Band */
+.sram-contact-form-section {
+  background-color: var(--color-white);
+  padding-block: 42px 56px;
+}
+
+.sram-contact-form-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(26px, 2.3vw, 32px);
+  line-height: 1.15;
+  color: var(--color-navy-700);
+  margin-bottom: 14px;
+}
+
+.sram-contact-form {
+  max-width: 100%;
+}
+
+.sram-contact-field {
+  border-bottom: 1px solid rgba(185, 116, 63, 0.38);
+  padding-top: 10px;
+  transition: border-color var(--transition-fast);
+}
+
+.sram-contact-field label {
+  display: block;
+  color: var(--color-navy-700);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sram-contact-field:focus-within {
+  border-bottom-color: var(--color-navy-700);
+}
+
+.sram-contact-field input,
+.sram-contact-field textarea {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  outline: none;
+  min-height: 44px;
+  padding: 8px 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--color-text-dark);
+  resize: vertical;
+}
+
+.sram-contact-field-textarea textarea {
+  min-height: 76px;
+  padding-top: 16px;
+}
+
+.sram-contact-status {
+  margin-top: 16px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.sram-contact-status.is-error {
+  color: #b91c1c;
+}
+
+.sram-contact-submit-wrap {
+  margin-top: 28px;
+}
+
+.sram-contact-submit-btn {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(20px, 1.55vw, 24px);
+  color: var(--color-navy-700);
+  transition: color var(--transition-fast);
+}
+
+.sram-contact-submit-arrow {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  transition: transform var(--transition-fast);
+}
+
+.sram-contact-submit-btn:hover {
+  color: var(--color-orange-500);
+}
+
+.sram-contact-submit-btn:hover .sram-contact-submit-arrow {
+  transform: translateX(4px);
+}
+
+.sram-contact-note {
+  margin-top: 6px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.sram-contact-note a,
+.sram-contact-email-link {
+  color: var(--color-navy-700);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sram-contact-email-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Tablet (768px) */
+@media (max-width: 1024px) {
+  .sram-contact-container {
+    padding-inline: var(--gutter-tablet);
+  }
+
+  .sram-contact-hero {
+    padding-top: 26px;
+    padding-bottom: 34px;
+  }
+
+  .sram-contact-subtitle {
+    max-width: 520px;
+  }
+
+  .sram-contact-topics {
+    padding-block: 28px 34px;
+  }
+
+  .sram-contact-form-section {
+    padding-block: 36px 46px;
+  }
+}
+
+/* Mobile (390px) */
+@media (max-width: 767px) {
+  .sram-contact-container {
+    padding-inline: var(--gutter-mobile);
+  }
+
+  .sram-contact-hero {
+    padding-top: 20px;
+    padding-bottom: 26px;
+  }
+
+  .sram-contact-breadcrumb {
+    margin-bottom: 16px;
+  }
+
+  .sram-contact-title {
+    font-size: 44px;
+    margin-bottom: 10px;
+  }
+
+  .sram-contact-subtitle {
+    font-size: 22px;
+  }
+
+  .sram-contact-topics {
+    padding-block: 24px 28px;
+  }
+
+  .sram-contact-topic-btn {
+    padding: 13px 0;
+    font-size: 18px;
+  }
+
+  .sram-contact-form-section {
+    padding-block: 28px 40px;
+  }
+
+  .sram-contact-form-heading {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .sram-contact-field input,
+  .sram-contact-field textarea {
+    font-size: 16px;
+  }
+
+  .sram-contact-submit-btn {
+    font-size: 20px;
+  }
+}

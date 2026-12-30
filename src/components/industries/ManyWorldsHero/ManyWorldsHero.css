@@ -1,0 +1,78 @@
+.sram-ind-hero {
+  background-color: var(--color-white);
+  width: 100%;
+}
+
+.sram-ind-hero-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 28px var(--gutter-desktop) 26px;
+}
+
+.sram-ind-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+  margin-bottom: 14px;
+}
+
+.sram-ind-breadcrumb a:hover {
+  color: var(--color-navy-700);
+}
+
+.sram-ind-hero-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(36px, 4.6vw, 66px);
+  line-height: 1.04;
+  color: var(--color-navy-700);
+  margin-bottom: 10px;
+}
+
+.sram-ind-hero-sub {
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  color: #475569;
+  max-width: 680px;
+}
+
+@media (max-width: 1024px) {
+  .sram-ind-hero-inner {
+    padding: 24px var(--gutter-tablet) 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-ind-hero-inner {
+    padding: 20px var(--gutter-mobile) 18px;
+  }
+
+  .sram-ind-hero-sub {
+    font-size: 14px;
+  }
+}
+
+.sram-ind-breadcrumb.sram-ind-tablet-only { display: none; }
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sram-ind-hero-inner { padding: 32px var(--gutter-tablet) 28px; }
+  .sram-ind-breadcrumb.sram-ind-tablet-only { display: block; margin-bottom: 10px; }
+  .sram-ind-hero-title { font-size: clamp(36px, 4.6vw, 46px); line-height: 1.06; }
+  .sram-ind-hero-sub { font-size: 15px; line-height: 1.5; }
+}
+
+@media (max-width: 767px) {
+  .sram-ind-hero-inner { padding: 24px var(--gutter-mobile) 22px; }
+  .sram-ind-breadcrumb.sram-ind-tablet-only {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    margin-bottom: 10px;
+  }
+  .sram-ind-hero-title { font-size: 34px; line-height: 1.06; margin-bottom: 8px; }
+  .sram-ind-hero-sub { font-size: 14px; line-height: 1.5; }
+}

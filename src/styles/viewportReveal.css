@@ -1,0 +1,20 @@
+@media (prefers-reduced-motion: no-preference) {
+  :is(
+    [data-viewport-reveal="item"][data-reveal-phase="start"]:not(:focus-within),
+    [data-viewport-reveal="group"][data-reveal-phase="start"]:not(:focus-within) [data-viewport-reveal-part]
+  ) {
+    opacity: var(--reveal-start-opacity, 0);
+    transform: var(--reveal-transform, translateY(var(--reveal-distance, 14px)));
+  }
+
+  :is(
+    [data-viewport-reveal="item"][data-reveal-phase="complete"]:not(:focus-within),
+    [data-viewport-reveal="group"][data-reveal-phase="complete"]:not(:focus-within) [data-viewport-reveal-part]
+  ) {
+    --reveal-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    transition:
+      opacity var(--reveal-duration, 560ms) var(--reveal-ease),
+      transform var(--reveal-duration, 560ms) var(--reveal-ease);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+}

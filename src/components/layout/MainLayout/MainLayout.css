@@ -1,0 +1,23 @@
+.sram-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+}
+
+.sram-main {
+  flex: 1;
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .sram-main {
+    overflow-x: clip;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sram-main {
+    overflow-x: clip;
+  }
+}

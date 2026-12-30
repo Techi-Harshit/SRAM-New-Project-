@@ -1,0 +1,417 @@
+.sram-about-eco {
+  background-color: var(--color-cream-50);
+  width: 100%;
+  border-bottom: 1px solid #e4e8f2;
+}
+
+.sram-about-eco-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 44px var(--gutter-desktop) 48px;
+}
+
+.sram-about-eco-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.sram-about-eco-kicker {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--color-copper-500);
+}
+
+.sram-about-eco-top-label {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  color: var(--color-navy-700);
+}
+
+.sram-about-eco-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(32px, 3.6vw, 50px);
+  line-height: 1.04;
+  color: var(--color-navy-700);
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.sram-about-eco-sublabel {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: #475569;
+  margin-bottom: 24px;
+}
+
+/* Adaptive 4-Row Matrix */
+.sram-eco-matrix {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sram-eco-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  transition: grid-template-columns 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Staggered architectural brickwork proportions for inactive rows */
+.sram-eco-row-0 { grid-template-columns: 1.12fr 0.88fr; }
+.sram-eco-row-1 { grid-template-columns: 0.82fr 1.18fr; }
+.sram-eco-row-2 { grid-template-columns: 1.24fr 0.76fr; }
+.sram-eco-row-3 { grid-template-columns: 0.92fr 1.08fr; }
+
+.sram-eco-row.has-active-left {
+  grid-template-columns: 2.15fr 1fr;
+}
+
+.sram-eco-row.has-active-right {
+  grid-template-columns: 1fr 2.15fr;
+}
+
+/* Inactive Warm Cell */
+.sram-eco-cell {
+  background-color: #ebe6db;
+  padding: 16px 18px;
+  min-height: 58px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 3px;
+  text-align: left;
+  border: 0;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.sram-eco-cell:hover {
+  background-color: #e2dcd0;
+}
+
+.sram-eco-cell-num {
+  font-family: var(--font-sans);
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--color-copper-500);
+}
+
+.sram-eco-cell-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(16px, 1.35vw, 20px);
+  line-height: 1.2;
+  color: var(--color-navy-700);
+}
+
+/* Expanded Active Card */
+.sram-eco-card {
+  position: relative;
+  min-height: clamp(250px, 28vw, 310px);
+  overflow: hidden;
+  background-color: var(--color-navy-900);
+  display: flex;
+  align-items: flex-end;
+  animation: sramEcoExpand 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes sramEcoExpand {
+  from {
+    opacity: 0.72;
+    transform: scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.sram-eco-card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sram-eco-card:hover .sram-eco-card-img {
+  transform: scale(1.04);
+}
+
+.sram-eco-card-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 28, 77, 0.08) 0%,
+    rgba(15, 28, 77, 0.55) 45%,
+    rgba(15, 28, 77, 0.94) 76%,
+    #0f1c4d 100%
+  );
+}
+
+.sram-eco-card-body {
+  position: relative;
+  z-index: 2;
+  padding: 22px 24px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sram-eco-card-num {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.sram-eco-card-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.3vw, 32px);
+  line-height: 1.1;
+  color: var(--color-white);
+}
+
+.sram-eco-card-desc {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 19px;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 520px;
+}
+
+.sram-eco-card-companies {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.sram-eco-card-link {
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11.5px;
+  color: var(--color-white);
+  transition: color var(--transition-fast), gap var(--transition-fast);
+}
+
+.sram-eco-card-link:hover {
+  color: var(--color-orange-500);
+  gap: 10px;
+}
+
+.sram-eco-cell.is-selected {
+  background-color: #e2dcd0;
+}
+
+.sram-eco-cell-text {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 19px;
+  color: #475569;
+}
+
+.sram-eco-cell-detail {
+  justify-content: center;
+}
+
+.sram-about-eco-bottom {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border-muted);
+}
+
+.sram-about-eco-bottom-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.15;
+  color: var(--color-navy-700);
+}
+
+.sram-about-eco-footnote {
+  margin-top: 8px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-copper-500);
+}
+
+/* Tablet (768px) */
+@media (max-width: 1024px) {
+  .sram-about-eco-inner {
+    padding: 36px var(--gutter-tablet) 44px;
+  }
+
+  .sram-eco-row.has-active-left {
+    grid-template-columns: 1.85fr 1fr;
+  }
+
+  .sram-eco-row.has-active-right {
+    grid-template-columns: 1fr 1.85fr;
+  }
+
+  .sram-eco-card {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-about-eco-inner {
+    padding: 30px var(--gutter-mobile) 36px;
+  }
+
+  .sram-eco-row.has-active-left,
+  .sram-eco-row.has-active-right {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .sram-eco-card.is-active {
+    grid-column: 1 / -1;
+    min-height: 250px;
+  }
+
+  .sram-eco-row.has-active-left .sram-eco-cell,
+  .sram-eco-row.has-active-right .sram-eco-cell {
+    grid-column: 1 / -1;
+    min-height: 54px;
+  }
+
+  .sram-eco-cell {
+    padding: 12px 11px;
+    min-height: 62px;
+    height: auto;
+  }
+
+  .sram-eco-cell-title {
+    font-size: 14px;
+    line-height: 1.22;
+    overflow-wrap: break-word;
+  }
+
+  .sram-eco-card-body {
+    padding: 18px 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sram-group-about .sram-about-eco-inner {
+    padding: 36px var(--gutter-mobile) 40px;
+  }
+
+  .sram-group-about .sram-about-eco-header {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    margin-bottom: 12px;
+  }
+
+  .sram-group-about .sram-about-eco-heading {
+    font-size: clamp(32px, 8.5vw, 44px);
+    line-height: 1.04;
+    margin-bottom: 12px;
+  }
+
+  .sram-group-about .sram-about-eco-sublabel {
+    margin-bottom: 24px;
+    line-height: 1.5;
+  }
+
+  .sram-group-about .sram-eco-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .sram-group-about .sram-eco-row-1 {
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  }
+
+  .sram-group-about .sram-eco-row-2 {
+    grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr);
+  }
+
+  .sram-group-about .sram-eco-row.has-active-right {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.85fr);
+  }
+
+  .sram-group-about .sram-eco-card.is-active {
+    grid-column: 2;
+    min-width: 0;
+    min-height: 250px;
+  }
+
+  .sram-group-about .sram-eco-card-body {
+    padding: clamp(90px, 26vw, 140px) 12px 16px;
+    gap: 6px;
+    overflow-wrap: anywhere;
+  }
+
+  .sram-group-about .sram-eco-card-title {
+    font-size: clamp(19px, 5.2vw, 28px);
+    line-height: 1.12;
+  }
+
+  .sram-group-about .sram-eco-card-desc {
+    font-size: clamp(12px, 3.3vw, 14px);
+    line-height: 1.45;
+  }
+
+  .sram-group-about .sram-eco-cell {
+    min-width: 0;
+    min-height: 92px;
+    padding: 14px 12px;
+    gap: 6px;
+    background: var(--ayush-beige);
+    justify-content: flex-start;
+    overflow-wrap: anywhere;
+  }
+
+  .sram-group-about .sram-eco-cell.is-selected {
+    grid-column: 1;
+    background: #e2dcd0;
+  }
+
+  .sram-group-about .sram-eco-cell-title {
+    font-size: clamp(16px, 4.4vw, 20px);
+    line-height: 1.2;
+  }
+
+  .sram-group-about .sram-eco-row-compact .sram-eco-cell-text,
+  .sram-group-about .sram-eco-row-compact .sram-eco-cell-num {
+    display: none;
+  }
+
+  .sram-group-about .sram-eco-cell.is-selected .sram-eco-cell-title {
+    font-size: clamp(14px, 3.6vw, 18px);
+  }
+
+  .sram-group-about .sram-eco-cell.is-selected .sram-eco-cell-text {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .sram-group-about .sram-eco-cell-detail {
+    justify-content: center;
+  }
+
+  .sram-group-about .sram-about-eco-bottom {
+    margin-top: 32px;
+  }
+}

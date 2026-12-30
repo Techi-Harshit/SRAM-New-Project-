@@ -1,0 +1,118 @@
+.sram-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.sram-loader.is-exiting {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.sram-loader-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vh, 22px);
+  padding: 0 20px;
+}
+
+.sram-loader-emblem {
+  width: min(48vw, 36vh, 212px);
+  overflow: visible;
+}
+
+.sram-loader-motto {
+  fill: var(--color-navy-700);
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.sram-loader-wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 1.08;
+}
+
+.sram-loader-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(24px, min(9vw, 7vh), 42px);
+  letter-spacing: 1.5px;
+  color: var(--color-copper-500);
+  white-space: nowrap;
+}
+
+.sram-loader-sub {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: clamp(9px, min(3vw, 2.3vh), 13px);
+  letter-spacing: 0.22em;
+  color: var(--color-navy-700);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sram-loader-emblem {
+    animation: sram-emblem-settle 1.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .sram-loader-core {
+    transform-origin: 50% 57%;
+    animation: sram-core-in 0.58s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .sram-loader-motto {
+    animation: sram-motto-in 0.52s ease-out 0.32s both;
+  }
+
+  .sram-loader-blue,
+  .sram-loader-green,
+  .sram-loader-orange {
+    transform-box: fill-box;
+    transform-origin: center top;
+    animation: sram-ray-in 0.32s ease-out both;
+  }
+
+  .sram-loader-blue { animation-delay: 0.44s; }
+  .sram-loader-green { animation-delay: 0.62s; }
+  .sram-loader-orange { animation-delay: 0.8s; }
+  .sram-loader-title { animation: sram-wordmark-in 0.42s ease-out 1.25s both; }
+  .sram-loader-sub { animation: sram-wordmark-in 0.32s ease-out 1.52s both; }
+}
+
+@keyframes sram-emblem-settle {
+  0%, 65% { transform: translateY(14%) scale(1.22); }
+  100% { transform: none; }
+}
+
+@keyframes sram-core-in {
+  from { opacity: 0; transform: scale(0.42); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes sram-motto-in {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(0); }
+}
+
+@keyframes sram-ray-in {
+  from { opacity: 0; transform: scaleY(0); }
+  to { opacity: 1; transform: scaleY(1); }
+}
+
+@keyframes sram-wordmark-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,852 @@
+.sram-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: var(--color-white);
+}
+
+/* 3-Color Brand Stripe */
+.sram-brand-stripe {
+  display: flex;
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+}
+
+.sram-brand-stripe .stripe-orange {
+  flex: 1;
+  background-color: var(--color-orange-500);
+}
+
+.sram-brand-stripe .stripe-green {
+  flex: 1;
+  background-color: var(--color-green-500);
+}
+
+.sram-brand-stripe .stripe-navy {
+  flex: 1;
+  background-color: var(--color-navy-700);
+}
+
+/* Utility Bar */
+.sram-utility-bar {
+  background-color: var(--color-navy-900);
+  width: 100%;
+}
+
+.sram-utility-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 10px var(--gutter-desktop);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sram-tagline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sram-tagline-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-orange-500);
+  flex-shrink: 0;
+}
+
+.sram-tagline-text {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  color: var(--color-navy-muted);
+  white-space: nowrap;
+}
+
+.sram-utility-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.sram-utility-link {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--color-white);
+  transition: color var(--transition-fast);
+}
+
+.sram-utility-link:hover {
+  color: var(--color-orange-500);
+}
+
+/* Main Header */
+.sram-main-header {
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-header);
+  position: relative;
+  z-index: 20;
+}
+
+.sram-main-header-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 14px var(--gutter-desktop);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Logo */
+.sram-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.sram-logo-img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sram-wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.08;
+}
+
+.sram-wordmark-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 30px;
+  letter-spacing: 1.2px;
+  color: var(--color-copper-500);
+  white-space: nowrap;
+}
+
+.sram-wordmark-sub {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 9.5px;
+  letter-spacing: 2.6px;
+  color: var(--color-navy-700);
+  white-space: nowrap;
+}
+
+/* Main Nav */
+.sram-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.sram-nav-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.sram-nav-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--color-navy-800);
+  white-space: nowrap;
+  transition: color var(--transition-fast);
+}
+
+.sram-nav-item.is-active .sram-nav-trigger,
+.sram-nav-trigger:hover {
+  color: var(--color-navy-700);
+}
+
+.sram-nav-chevron {
+  transition: transform var(--transition-fast);
+}
+
+.sram-nav-chevron.is-rotated {
+  transform: rotate(180deg);
+  color: var(--color-orange-500);
+}
+
+.sram-nav-bar {
+  height: 3px;
+  width: 100%;
+  border-radius: 2px;
+  background-color: transparent;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.25s ease, background-color var(--transition-fast);
+}
+
+.sram-nav-item.is-active .sram-nav-bar,
+.sram-nav-item:hover .sram-nav-bar {
+  background-color: var(--color-orange-500);
+  transform: scaleX(1);
+}
+
+/* Contact Us Primary Pill */
+.sram-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sram-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: var(--color-orange-500);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 13px 23px 13px 29px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-cta);
+  white-space: nowrap;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.sram-contact-pill:hover {
+  background-color: var(--color-orange-600);
+  transform: translateY(-1px);
+}
+
+/* Figma Tablet/Mobile Icon Buttons (42x42 rounded-[12px] #f5f7fc) */
+.sram-icon-btn-mobile {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background-color: #f5f7fc;
+  color: var(--color-navy-700);
+  transition: background-color var(--transition-fast);
+}
+
+.sram-icon-btn-mobile:hover {
+  background-color: #e8ecf8;
+}
+
+/* Mega Menus */
+.sram-megamenu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-megamenu);
+  border-top: 1px solid #eef1f7;
+  z-index: 30;
+  animation: sramMegaMenuDrop 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sram-megamenu-body {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  display: flex;
+  align-items: stretch;
+}
+
+.sram-megamenu-intro {
+  position: relative;
+  width: 380px;
+  flex-shrink: 0;
+  background-color: var(--color-navy-700);
+  padding: 44px 36px 44px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.sram-intro-stripes {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 380px;
+  height: 220px;
+  pointer-events: none;
+}
+
+.sram-intro-eyebrow {
+  position: relative;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 2.4px;
+  color: var(--color-orange-500);
+}
+
+.sram-intro-title {
+  position: relative;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.25;
+  color: var(--color-white);
+}
+
+.sram-intro-desc {
+  position: relative;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--color-navy-muted);
+}
+
+.sram-intro-cta {
+  position: relative;
+  margin-top: 6px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-white);
+  color: var(--color-navy-700);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 11px 16px 11px 20px;
+  border-radius: 999px;
+  transition: transform var(--transition-fast);
+}
+
+.sram-intro-cta:hover {
+  transform: translateX(2px);
+}
+
+/* About Mega Menu */
+.sram-about-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px 80px 40px 44px;
+  align-content: center;
+}
+
+.sram-about-card {
+  border: 1px solid #e4e8f2;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.sram-about-card:hover {
+  border-color: var(--color-orange-500);
+  box-shadow: 0 10px 24px rgba(26, 48, 120, 0.08);
+  transform: translateY(-2px);
+}
+
+.sram-about-card-title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--color-navy-800);
+}
+
+.sram-about-card-sub {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: #5b6478;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.sram-about-card-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-orange-500);
+}
+
+/* Industries Mega Menu */
+.sram-industry-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 36px 80px 36px 40px;
+}
+
+.sram-industry-card {
+  background-color: var(--color-white);
+  border: 1px solid #e4e8f2;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.sram-industry-card.is-selected,
+.sram-industry-card:hover {
+  border: 1.5px solid var(--color-orange-500);
+  box-shadow: 0px 10px 24px rgba(26, 48, 120, 0.12);
+  transform: translateY(-2px);
+}
+
+.sram-industry-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sram-industry-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sram-industry-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.sram-industry-icon.accent-orange { background-color: rgba(242, 106, 27, 0.12); }
+.sram-industry-icon.accent-green { background-color: rgba(30, 148, 72, 0.12); }
+.sram-industry-icon.accent-navy { background-color: rgba(26, 48, 120, 0.12); }
+
+.sram-count-chip {
+  background-color: #f5f7fc;
+  color: #5b6478;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.sram-industry-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sram-industry-title {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.25;
+  color: var(--color-navy-800);
+}
+
+.sram-industry-card.is-selected .sram-industry-title {
+  color: var(--color-orange-500);
+}
+
+.sram-industry-companies {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #5b6478;
+}
+
+/* Companies Mega Menu */
+.sram-companies-columns {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 40px 80px 40px 56px;
+}
+
+.sram-company-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sram-company-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e4e8f2;
+  transition: transform var(--transition-fast);
+}
+
+.sram-company-row:hover {
+  transform: translateX(3px);
+}
+
+.sram-company-bar {
+  width: 4px;
+  height: 38px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.sram-company-bar.accent-orange { background-color: var(--color-orange-500); }
+.sram-company-bar.accent-green { background-color: var(--color-green-500); }
+.sram-company-bar.accent-navy { background-color: var(--color-navy-700); }
+
+.sram-company-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sram-company-name {
+  font-weight: 600;
+  font-size: 14.5px;
+  color: var(--color-navy-800);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sram-company-sector {
+  font-size: 12px;
+  color: #5b6478;
+}
+
+.sram-company-arrow {
+  color: #5b6478;
+  flex-shrink: 0;
+}
+
+/* Mega Menu Footer Strip */
+.sram-megamenu-footer {
+  background-color: #f5f7fc;
+  padding: 16px var(--gutter-desktop);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+.sram-megamenu-meta {
+  font-weight: 500;
+  font-size: 13px;
+  color: #5b6478;
+}
+
+.sram-megamenu-footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--color-orange-500);
+}
+
+/* Mobile / Tablet Drawer (Figma 6:607 & 38:856) */
+.sram-mobile-overlay {
+  display: none;
+}
+
+.sram-mobile-drawer {
+  background-color: var(--color-white);
+  padding: 16px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: -12px 0 36px rgba(15, 28, 77, 0.18);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sram-mobile-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e4e8f2;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--color-navy-800);
+}
+
+.sram-mobile-close {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--color-navy-700);
+  background-color: #f5f7fc;
+}
+
+.sram-mobile-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sram-mobile-group {
+  border-bottom: 1px solid #e4e8f2;
+}
+
+.sram-mobile-accordion-btn,
+.sram-mobile-plain-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 0;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-navy-800);
+}
+
+.sram-mobile-item-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sram-mobile-item-label svg {
+  color: var(--color-copper-500);
+  flex-shrink: 0;
+}
+
+.sram-mobile-accordion-btn.is-open {
+  color: var(--color-navy-700);
+  font-weight: 600;
+}
+
+.sram-mobile-accordion-btn.is-active,
+.sram-mobile-plain-link.is-active,
+.sram-mobile-util-link.is-active {
+  background-color: #eef1fa;
+  color: var(--color-navy-700);
+}
+
+.sram-mobile-accordion-btn.is-active {
+  padding-inline: 12px;
+  border-radius: 8px;
+}
+
+.sram-mobile-chevron {
+  transition: transform 0.3s ease;
+}
+
+.sram-mobile-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.sram-mobile-plain-link {
+  border-bottom: 1px solid #e4e8f2;
+}
+
+.sram-mobile-sublist {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background-color: var(--color-cream-100);
+}
+
+.sram-mobile-subitem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 4px;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  color: var(--color-navy-800);
+}
+
+.sram-mobile-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sram-mobile-dot.dot-orange { background-color: var(--color-orange-500); }
+.sram-mobile-dot.dot-green { background-color: var(--color-green-500); }
+.sram-mobile-dot.dot-navy { background-color: var(--color-navy-700); }
+
+.sram-mobile-viewall {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px 0;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-orange-500);
+}
+
+.sram-mobile-utility {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sram-mobile-util-link {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: #5b6478;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.sram-mobile-cta {
+  width: 100%;
+}
+
+/* Responsive Breakpoints (1440 -> 768 Tablet -> 390 Mobile) */
+@media (max-width: 1200px) {
+  .sram-utility-inner,
+  .sram-main-header-inner {
+    padding-inline: var(--gutter-tablet);
+  }
+
+  .sram-nav {
+    gap: 24px;
+  }
+
+  .sram-industry-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 28px 40px;
+  }
+
+  .sram-companies-columns {
+    padding: 28px 40px;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .sram-utility-bar,
+  .sram-nav,
+  .sram-header-actions .sram-contact-pill,
+  .sram-megamenu {
+    display: none;
+  }
+
+  .sram-header-actions {
+    gap: 0;
+  }
+
+  .sram-icon-btn-mobile {
+    display: inline-flex;
+  }
+
+  .sram-mobile-overlay {
+    --drawer-duration: 240ms;
+    --drawer-easing: cubic-bezier(0.22, 1, 0.36, 1);
+    display: block;
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: 1100;
+    visibility: hidden;
+    pointer-events: none;
+    transition: visibility 0s linear var(--drawer-duration);
+  }
+
+  .sram-mobile-overlay.is-open {
+    --drawer-duration: 320ms;
+    visibility: visible;
+    pointer-events: auto;
+    transition-delay: 0s;
+  }
+
+  .sram-mobile-backdrop {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 28, 77, 0.52);
+    opacity: 0;
+    transition: opacity var(--drawer-duration) ease-out;
+  }
+
+  .sram-mobile-overlay.is-open .sram-mobile-backdrop {
+    opacity: 1;
+  }
+
+  .sram-mobile-drawer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80vw;
+    max-width: 340px;
+    height: 100dvh;
+    transform: translate3d(100%, 0, 0);
+    transition: transform var(--drawer-duration) var(--drawer-easing);
+  }
+
+  .sram-mobile-overlay.is-open .sram-mobile-drawer {
+    transform: translate3d(0, 0, 0);
+  }
+
+  .sram-main-header-inner {
+    padding: 11px 24px;
+  }
+
+  .sram-logo-img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .sram-wordmark-title {
+    font-size: 21.6px;
+    letter-spacing: 0.864px;
+  }
+
+  .sram-wordmark-sub {
+    font-size: 6.84px;
+    letter-spacing: 1.872px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sram-mobile-overlay,
+  .sram-mobile-drawer,
+  .sram-mobile-backdrop {
+    transition: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .sram-main-header-inner {
+    padding: 10px var(--gutter-mobile);
+    gap: 12px;
+  }
+
+  .sram-logo {
+    gap: 10px;
+  }
+}

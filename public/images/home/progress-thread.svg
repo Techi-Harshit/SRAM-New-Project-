@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1280" height="100" viewBox="0 0 1280 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Progress thread" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M0 94C210 94 270 62 440 48C610 34 710 0 880 0H1280" stroke-width="1.5" stroke="#B9743F"/>
+<path id="Vector_2" d="M0 99C2.76142 99 5 96.7614 5 94C5 91.2386 2.76142 89 0 89C-2.76142 89 -5 91.2386 -5 94C-5 96.7614 -2.76142 99 0 99Z" fill="#B9743F"/>
+<path id="Vector_3" d="M440 53C442.761 53 445 50.7614 445 48C445 45.2386 442.761 43 440 43C437.239 43 435 45.2386 435 48C435 50.7614 437.239 53 440 53Z" fill="#B9743F"/>
+<path id="Vector_4" d="M880 5C882.761 5 885 2.76142 885 0C885 -2.76142 882.761 -5 880 -5C877.239 -5 875 -2.76142 875 0C875 2.76142 877.239 5 880 5Z" fill="#B9743F"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="1280" height="100" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,228 @@
+/* =========================================================
+   🔁 REVEAL ANIMATION — scroll up/down dono me replay
+   ========================================================= */
+
+/* Base — hidden state */
+.sram-stagger-left,
+.sram-stagger-right {
+  opacity: 0;
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger, 0) * 90ms);
+  will-change: opacity, transform;
+}
+
+/* Enter from LEFT */
+.sram-stagger-left {
+  transform: translateX(-60px);
+}
+
+/* Enter from RIGHT */
+.sram-stagger-right {
+  transform: translateX(60px);
+}
+
+/* ✅ Visible — slide to center */
+.sram-careers.is-visible .sram-stagger-left,
+.sram-careers.is-visible .sram-stagger-right {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================================================
+   SECTION STYLES
+   ========================================================= */
+
+.sram-careers {
+  background-color: var(--color-cream-100);
+  width: 100%;
+  overflow: hidden; /* 🚫 horizontal scrollbar se bachao */
+}
+
+.sram-careers-inner {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 32px var(--gutter-desktop) 40px;
+}
+
+.sram-careers-heading {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(34px, 3.8vw, 54px);
+  line-height: 1.04;
+  color: var(--color-navy-700);
+  margin-bottom: 10px;
+}
+
+.sram-careers-subrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.sram-careers-subtitle {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  color: var(--color-navy-700);
+}
+
+.sram-careers-explore {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 18px;
+  color: var(--color-navy-700);
+  white-space: nowrap;
+  transition: color var(--transition-fast);
+}
+
+.sram-careers-explore:hover {
+  color: var(--color-orange-500);
+}
+
+.sram-careers-mosaic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.sram-careers-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sram-career-tile {
+  position: relative;
+  background-color: #263c50;
+  overflow: hidden;
+}
+
+.sram-career-tile.is-large {
+  height: clamp(340px, 50vh, 440px);
+}
+
+.sram-career-tile.is-medium {
+  height: clamp(160px, 23.5vh, 210px);
+}
+
+.sram-career-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform-origin: center top;
+  transition: transform 0.5s ease;
+}
+
+.sram-career-tile.is-medium .sram-career-img {
+  object-position: 70% 52%;
+  transform-origin: 70% 52%;
+}
+
+.sram-career-tile:hover .sram-career-img {
+  transform: scale(1.04);
+}
+
+.sram-career-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 125px;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 15, 31, 0) 0%,
+    rgba(8, 15, 31, 0.9) 100%
+  );
+  pointer-events: none;
+}
+
+.sram-career-num {
+  position: absolute;
+  left: 24px;
+  top: 22px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-white);
+}
+
+.sram-career-content {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sram-career-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(26px, 2.5vw, 36px);
+  line-height: 1.1;
+  color: var(--color-white);
+}
+
+.sram-career-link {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: var(--color-white);
+  transition: color var(--transition-fast);
+}
+
+.sram-career-link:hover {
+  color: #f4d3a3;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1024px) {
+  .sram-careers-inner {
+    padding: 40px var(--gutter-tablet) 52px;
+  }
+
+  .sram-careers-subrow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sram-careers-mosaic {
+    grid-template-columns: 1fr;
+  }
+
+  .sram-career-tile.is-large {
+    height: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sram-careers-inner {
+    padding: 36px var(--gutter-mobile) 44px;
+  }
+
+  .sram-career-tile.is-large,
+  .sram-career-tile.is-medium {
+    height: 260px;
+  }
+
+  .sram-career-tile.is-medium .sram-career-img {
+    object-position: center top;
+    transform-origin: center top;
+  }
+
+  /* 📱 Mobile pe slide distance kam */
+  .sram-stagger-left {
+    transform: translateX(-30px);
+  }
+  .sram-stagger-right {
+    transform: translateX(30px);
+  }
+}

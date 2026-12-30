@@ -1,0 +1,508 @@
+.sram-ayush-page {
+  --ayush-cream: #faf8f3;
+  --ayush-navy: #0d2144;
+  --ayush-ink: #14284b;
+  --ayush-gold: #c5a065;
+  --ayush-beige: #efeae0;
+  --ayush-muted: #475569;
+  --ayush-slate: #cbd5e1;
+  --ayush-gutter: clamp(20px, 5vw, 80px);
+  --ayush-section: clamp(48px, 7.5vw, 112px);
+  --ayush-display: clamp(36px, 6.4vw, 84px);
+  --color-cream-50: var(--ayush-cream);
+  --color-navy-900: var(--ayush-navy);
+  --color-navy-700: var(--ayush-ink);
+  --color-navy-muted: var(--ayush-slate);
+  --color-copper-500: #8a5b29;
+  --color-border-muted: #d8cfbe;
+  --gutter-desktop: var(--ayush-gutter);
+  --gutter-tablet: var(--ayush-gutter);
+  --gutter-mobile: var(--ayush-gutter);
+  background: var(--ayush-cream);
+  color: var(--ayush-ink);
+  overflow-x: clip;
+}
+
+.sram-ayush-page :is(a, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1024px) {
+  .sram-group-about .sram-ayush-page {
+    --ayush-display: clamp(48px, 4.5vw, 64px);
+    --ayush-section: clamp(48px, 4.5vw, 68px);
+    --ayush-gutter: clamp(40px, 4.5vw, 64px);
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-hero {
+    padding-block-start: 0;
+  }
+
+  .sram-group-about .sram-about-hero-photo {
+    min-height: clamp(420px, 36vw, 520px);
+  }
+
+  .sram-group-about .sram-about-hero-card {
+    padding: clamp(28px, 2.8vw, 40px);
+  }
+
+  .sram-group-about .sram-about-hero-title {
+    font-size: clamp(36px, 3.4vw, 48px);
+    line-height: 1.08;
+  }
+
+  .sram-group-about .sram-about-motto {
+    font-size: clamp(24px, 2vw, 30px);
+  }
+
+  .sram-group-about .sram-about-hero-motto-wrap,
+  .sram-group-about .sram-ayush-page .sram-about-story-inner,
+  .sram-group-about .sram-ayush-page .sram-about-forward {
+    padding-block: clamp(32px, 3.2vw, 48px);
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-strip {
+    min-height: clamp(350px, 30vw, 440px);
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-strip-inner {
+    padding-block: clamp(28px, 2.5vw, 36px);
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-strip-statement {
+    font-size: clamp(40px, 3.6vw, 52px);
+    line-height: 1.08;
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-forward-title {
+    font-size: clamp(32px, 3vw, 44px);
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-horizon-accordion {
+    height: clamp(360px, 31vw, 460px);
+    min-height: 0;
+  }
+
+  .sram-group-about .sram-ayush-page .sram-about-horizon-details .sram-about-horizon-title {
+    font-size: clamp(32px, 3vw, 42px);
+  }
+}
+
+.sram-ayush-page .sram-about-story-inner {
+  padding-block: clamp(32px, 5vw, 72px);
+  border-top: 1px solid var(--color-border-muted);
+}
+
+.sram-ayush-page .sram-about-thread {
+  height: 36px;
+  background: var(--ayush-gold);
+}
+
+.sram-ayush-page :is(
+  .sram-about-story-tag,
+  .sram-about-story-top-label,
+  .sram-about-forward-tag,
+  .sram-about-horizon-top-label,
+  .sram-about-horizon-num,
+  .sram-about-eco-kicker,
+  .sram-about-eco-top-label,
+  .sram-about-cont-tag,
+  .sram-about-cont-top-label
+) {
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+}
+
+.sram-ayush-page .sram-about-story-heading {
+  max-width: 23ch;
+  margin-bottom: 0;
+  font-size: var(--ayush-display);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.sram-ayush-page .sram-about-strip {
+  min-height: clamp(330px, 41vw, 550px);
+}
+
+.sram-ayush-page .sram-about-strip-shade {
+  background: linear-gradient(0deg, rgb(13 33 68 / 90%), rgb(13 33 68 / 12%) 82%);
+}
+
+.sram-ayush-page .sram-about-strip-inner {
+  padding-block: clamp(26px, 4vw, 60px);
+}
+
+.sram-ayush-page .sram-about-strip-statement {
+  font-size: clamp(34px, 5vw, 68px);
+  line-height: 1;
+}
+
+.sram-ayush-page :is(.sram-about-forward-tag, .sram-about-forward-vision, .sram-about-horizon-num) {
+  color: #e6c78f;
+}
+
+.sram-ayush-page .sram-about-forward {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 5vw, 72px);
+  align-items: start;
+  padding-block: clamp(34px, 5vw, 72px);
+}
+
+.sram-ayush-page .sram-about-forward-title {
+  font-size: clamp(32px, 4.3vw, 56px);
+  line-height: 1;
+}
+
+.sram-ayush-page .sram-about-story-bottom-strip {
+  padding-block: 20px;
+}
+
+.sram-ayush-page .sram-about-horizon-inner,
+.sram-ayush-page .sram-about-eco-inner {
+  padding-block: var(--ayush-section);
+}
+
+.sram-ayush-page :is(.sram-about-horizon-heading, .sram-about-eco-heading, .sram-about-cont-heading) {
+  max-width: 24ch;
+  font-size: var(--ayush-display);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.sram-ayush-page .sram-about-horizon-heading {
+  margin-bottom: 14px;
+}
+
+.sram-ayush-page .sram-about-horizon-accordion {
+  gap: 10px;
+}
+
+.sram-ayush-page .sram-about-horizon-panel:focus-visible {
+  outline-offset: -4px;
+}
+
+.sram-ayush-page .sram-about-horizon-panel.is-active .sram-about-horizon-shade {
+  background: linear-gradient(180deg, rgb(13 33 68 / 34%), rgb(13 33 68 / 92%));
+}
+
+.sram-ayush-page .sram-about-horizon-title {
+  margin-bottom: 0;
+}
+
+.sram-ayush-page .sram-about-horizon-closing .sram-about-horizon-title {
+  margin-bottom: 10px;
+}
+
+.sram-ayush-page .sram-about-cont-top {
+  padding-block-start: var(--ayush-section);
+}
+
+.sram-ayush-page .sram-about-cont-topic {
+  background: var(--ayush-beige);
+}
+
+.sram-ayush-page .sram-about-cont-topic:is(:hover, .is-active) {
+  background: #e4d8c4;
+}
+
+@media (min-width: 1024px) {
+  .sram-ayush-page .sram-about-horizon-accordion {
+    flex-direction: row;
+    align-items: stretch;
+    min-height: clamp(360px, 37vw, 540px);
+    height: auto;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel,
+  .sram-ayush-page .sram-about-horizon-panel.is-active {
+    display: flex;
+    height: auto;
+    min-width: 0;
+    transition: flex 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel {
+    flex: 1 1 0%;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel.is-active {
+    flex: 3 1 0%;
+  }
+
+  .sram-ayush-page .sram-about-horizon-content {
+    width: 100%;
+    height: auto;
+    padding: clamp(22px, 3vw, 44px);
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top {
+    align-self: flex-start;
+    writing-mode: vertical-rl;
+  }
+
+  .sram-ayush-page .sram-about-horizon-details .sram-about-horizon-title {
+    font-size: clamp(34px, 4vw, 54px);
+  }
+}
+
+@media (max-width: 1023px) {
+  .sram-ayush-page .sram-about-horizon-content {
+    height: auto;
+    min-height: 132px;
+    gap: 22px;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel.is-active .sram-about-horizon-content {
+    min-height: 280px;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel,
+  .sram-ayush-page .sram-about-horizon-panel.is-active {
+    height: auto;
+    min-width: 0;
+    transition: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .sram-ayush-page .sram-about-forward {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sram-ayush-page .sram-about-cont-figures,
+  .sram-ayush-page .sram-about-cont-topics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sram-ayush-page .sram-about-cont-horizon {
+    height: auto;
+    min-height: 280px;
+  }
+}
+
+/* Three principles accordion */
+.sram-ayush-page .sram-about-horizon-accordion {
+  display: flex;
+  width: 100%;
+  height: clamp(360px, 38vw, 520px);
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.sram-ayush-page .sram-about-horizon-panel {
+  position: relative;
+  display: flex;
+  flex: 1 1 0%;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  transition: flex 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.sram-ayush-page .sram-about-horizon-panel.is-active { flex: 3.5 1 0%; }
+.sram-ayush-page .sram-about-horizon-media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.sram-ayush-page .sram-about-horizon-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.sram-ayush-page .sram-about-horizon-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(13 33 68 / 38%), rgb(13 33 68 / 93%));
+}
+.sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-shade {
+  background: rgb(7 21 43 / 78%);
+}
+.sram-ayush-page .sram-about-horizon-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: clamp(18px, 2.4vw, 34px);
+}
+.sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+.sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-collapsed,
+.sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore {
+  display: none;
+}
+.sram-ayush-page .sram-about-horizon-num {
+  display: block;
+  color: #e6c78f;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top {
+  max-height: 100%;
+}
+.sram-ayush-page .sram-about-horizon-title {
+  font-size: clamp(28px, 3.2vw, 48px);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.sram-ayush-page .sram-about-horizon-collapsed {
+  display: none;
+}
+.sram-ayush-page .sram-about-horizon-explore {
+  color: #e6c78f;
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+.sram-ayush-page .sram-about-horizon-footer {
+  margin-top: 12px;
+  color: #e6c78f;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sram-ayush-page .sram-about-horizon-accordion {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+  }
+  .sram-ayush-page .sram-about-horizon-panel,
+  .sram-ayush-page .sram-about-horizon-panel.is-active {
+    flex: none;
+    width: 100%;
+    height: 94px;
+  }
+  .sram-ayush-page .sram-about-horizon-panel.is-active { height: 300px; }
+  .sram-ayush-page .sram-about-horizon-content { padding: 22px 26px; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+  }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top { grid-column: 1; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore { grid-column: 2; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-collapsed { grid-column: 3; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore {
+    display: inline;
+  }
+}
+
+@media (max-width: 767px) {
+  .sram-ayush-page { overflow-x: clip; }
+  .sram-ayush-page .sram-about-horizon-inner {
+    padding: 44px var(--gutter-mobile) 40px;
+  }
+  .sram-ayush-page .sram-about-horizon-heading {
+    font-size: clamp(34px, 9vw, 46px);
+    line-height: 1.04;
+  }
+  .sram-ayush-page .sram-about-horizon-accordion {
+    flex-direction: column;
+    height: auto;
+    gap: 8px;
+  }
+  .sram-ayush-page .sram-about-horizon-panel,
+  .sram-ayush-page .sram-about-horizon-panel.is-active {
+    flex: none;
+    width: 100%;
+    height: 86px;
+  }
+  .sram-ayush-page .sram-about-horizon-panel.is-active { height: 268px; }
+  .sram-ayush-page .sram-about-horizon-content { padding: 18px 20px; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 8px;
+  }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top { grid-column: 1; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore { grid-column: 2; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-collapsed { grid-column: 3; }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore {
+    display: inline;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sram-ayush-page .sram-about-horizon-panel.is-active .sram-about-horizon-name {
+    font-size: clamp(34px, 3.5vw, 52px);
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-content {
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: clamp(16px, 1.7vw, 28px);
+    gap: 12px;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-top {
+    display: contents;
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-name {
+    margin-top: auto;
+    font-size: clamp(23px, 2.1vw, 34px);
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore {
+    display: block;
+  }
+}
+
+@media (max-width: 1023px) {
+  .sram-about-horizon-name {
+    display: block;
+    font-size: clamp(24px, 6.2vw, 36px);
+    line-height: 1.05;
+  }
+
+  .sram-about-horizon-panel.is-active .sram-about-horizon-name {
+    font-size: clamp(32px, 8vw, 48px);
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-content {
+    min-height: 0;
+    padding-block: 10px;
+    grid-template-columns: 1fr;
+  }
+
+  .sram-ayush-page .sram-about-horizon-panel:not(.is-active) .sram-about-horizon-explore {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sram-ayush-page .sram-about-horizon-panel,
+  .sram-ayush-page .sram-about-horizon-bg {
+    transition: none;
+  }
+}
