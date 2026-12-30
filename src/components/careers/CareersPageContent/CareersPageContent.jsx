@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from 'react';
+import { useLocation } from 'react-router-dom';
 import { ArrowRight, FileCheck, Upload, X } from 'lucide-react';
 import { useViewportReveal } from '../../../hooks/useViewportReveal';
 import './CareersPageContent.css';
@@ -69,8 +70,9 @@ function CareerPhoto({ variant, src, alt, enabled }) {
 }
 
 export default function CareersPageContent({ introComplete = true }) {
+  const { hash } = useLocation();
   const [roleSearch, setRoleSearch] = useState('');
-  const [showRegisterForm, setShowRegisterForm] = useState(false);
+  const [showRegisterForm, setShowRegisterForm] = useState(hash === '#register-interest-panel');
   const [activeStep, setActiveStep] = useState('personal');
   const [dragActive, setDragActive] = useState(false);
   const [resumeFile, setResumeFile] = useState(null);

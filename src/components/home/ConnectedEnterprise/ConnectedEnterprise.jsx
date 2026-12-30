@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../../../hooks/useScroll';
 import './ConnectedEnterprise.css';
 
@@ -68,6 +69,7 @@ const SECTORS = [
   },
   {
     id: 'welfare',
+    industryId: 'sustainability',
     label: 'Social Welfare',
     companies: 'OM Charitable Trust',
     description:
@@ -261,7 +263,7 @@ export default function ConnectedEnterprise() {
       </div>
 
       <div className="sram-connected-inner">
-        <p className="sram-connected-index">02 / OUR BUSINESSES</p>
+        <p className="sram-connected-index">OUR BUSINESSES</p>
         <h2
           style={{ '--stagger': 0 }}
           className="sram-connected-heading sram-stagger-left"
@@ -362,18 +364,14 @@ export default function ConnectedEnterprise() {
           <h3 className="sram-sector-title">{activeSector.label}</h3>
           <p className="sram-sector-desc">{activeSector.description}</p>
           <p className="sram-sector-companies">{activeSector.companies}</p>
-          <a
-            href="#contact"
+          <Link
+            to={`/industries?industry=${activeSector.industryId ?? activeSector.id}`}
+            state={{ scrollToBanner: true }}
             className="sram-sector-readmore sram-touch-target"
-            onClick={(e) => {
-              e.preventDefault();
-              const el = document.querySelector('#contact');
-              if (el) el.scrollIntoView({ behavior: 'smooth' });
-            }}
           >
             <span>Read more</span>
             <span aria-hidden="true">→</span>
-          </a>
+          </Link>
         </div>
       </div>
     </section>

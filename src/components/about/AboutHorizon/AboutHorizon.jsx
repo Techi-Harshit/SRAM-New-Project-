@@ -39,7 +39,7 @@ export default function AboutHorizon() {
     >
       <div className="sram-about-horizon-inner">
         <div className="sram-about-horizon-header">
-          <span className="sram-about-horizon-num">03 / WHAT GUIDES US</span>
+          <span className="sram-about-horizon-num">WHAT GUIDES US</span>
           <span className="sram-about-horizon-top-label">Our purpose</span>
         </div>
 

@@ -21,7 +21,7 @@ const DISCLOSURES = [
     desc: 'Explore approved corporate governance information.',
     detail:
       'Our governance framework establishes clear board oversight, ethical standards, and accountability across all group businesses.',
-    to: '/about',
+    to: '/about#leadership-management',
     cta: 'Explore group leadership',
   },
   {

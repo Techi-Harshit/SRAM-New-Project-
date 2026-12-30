@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../../../hooks/useScroll';
 import './CareersSection.css';
 
@@ -30,18 +31,10 @@ export default function CareersSection() {
           <p className="sram-careers-subtitle">
             Build a career across construction, lead manufacturing, electric mobility, clean energy and Ayurveda wellness in India. 
           </p>
-          <a
-            href="#contact"
-            className="sram-careers-explore"
-            onClick={(e) => {
-              e.preventDefault();
-              const el = document.querySelector('#contact');
-              if (el) el.scrollIntoView({ behavior: 'smooth' });
-            }}
-          >
+          <Link to="/careers" className="sram-careers-explore">
             <span>Explore careers</span>
             <span aria-hidden="true">↗</span>
-          </a>
+          </Link>
         </div>
 
         <div className="sram-careers-mosaic">
@@ -59,13 +52,9 @@ export default function CareersSection() {
             <span className="sram-career-num">01</span>
             <div className="sram-career-content">
               <h3 className="sram-career-title">Find your opportunity</h3>
-              <a
-                href="#contact"
-                className="sram-career-link"
-                onClick={(e) => e.preventDefault()}
-              >
+              <Link to="/careers" className="sram-career-link">
                 Career opportunities at SRAM India Group ↗
-              </a>
+              </Link>
             </div>
           </article>
 
@@ -87,13 +76,9 @@ export default function CareersSection() {
               <span className="sram-career-num">02</span>
               <div className="sram-career-content">
                 <h3 className="sram-career-title">People behind progress</h3>
-                <a
-                  href="#contact"
-                  className="sram-career-link"
-                  onClick={(e) => e.preventDefault()}
-                >
+                <Link to="/about#leadership-management" className="sram-career-link">
                   Life at SRAM India Group ↗
-                </a>
+                </Link>
               </div>
             </article>
 
@@ -114,13 +99,9 @@ export default function CareersSection() {
               <span className="sram-career-num">03</span>
               <div className="sram-career-content">
                 <h3 className="sram-career-title">Grow beyond boundaries</h3>
-                <a
-                  href="#contact"
-                  className="sram-career-link"
-                  onClick={(e) => e.preventDefault()}
-                >
+                <Link to="/about#commitment-quality" className="sram-career-link">
                    Learning and culture at SRAM India Group ↗
-                </a>
+                </Link>
               </div>
             </article>
           </div>

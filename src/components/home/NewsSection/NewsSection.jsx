@@ -179,7 +179,7 @@ export default function NewsSection() {
       className={`sram-news sram-reveal ${isVisible ? 'is-visible' : ''}`}
     >
       <div className="sram-news-inner">
-        <p className="sram-news-index">04 / NEWS &amp; MEDIA</p>
+        <p className="sram-news-index">NEWS &amp; MEDIA</p>
         <h2
           style={{ '--stagger': 0 }}
           className="sram-news-heading sram-stagger-left"
@@ -275,7 +275,7 @@ export default function NewsSection() {
           <button
             type="button"
             className="sram-news-read sram-touch-target"
-            onClick={() => setModalOpen(true)}
+            onClick={() => navigate('/news')}
           >
             <span>Read full story</span>
             <span aria-hidden="true">→</span>

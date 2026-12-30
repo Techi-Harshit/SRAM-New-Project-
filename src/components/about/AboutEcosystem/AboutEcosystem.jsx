@@ -41,6 +41,7 @@ export default function AboutEcosystem({ groupPage }) {
 
   return (
     <section
+      id="commitment-quality"
       ref={ref}
       className={`sram-about-eco sram-reveal ${isVisible ? 'is-visible' : ''}`}
       aria-label="Our commitment to quality"

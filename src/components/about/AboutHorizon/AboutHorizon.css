@@ -303,8 +303,8 @@
     flex: none;
     min-width: 0;
     height: auto;
-    overflow: visible;
-    transition: none;
+    overflow: hidden;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .sram-about-horizon-media {
@@ -317,6 +317,8 @@
     height: auto;
     min-height: 140px;
     gap: 24px;
+    transition: min-height 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+      padding 0.48s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .sram-about-horizon-panel.is-active .sram-about-horizon-content {
@@ -324,11 +326,26 @@
   }
 
   .sram-about-horizon-bg {
-    transition: none;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .sram-about-horizon-shade {
-    transition: none;
+    transition: background 0.45s ease;
+  }
+
+  .sram-about-horizon-panel.is-active .sram-about-horizon-details {
+    animation: sramHorizonFadeIn 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @keyframes sramHorizonFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   .sram-about-horizon-panel:not(.is-active):hover .sram-about-horizon-bg {

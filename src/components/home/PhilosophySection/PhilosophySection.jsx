@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../../../hooks/useScroll';
 import './PhilosophySection.css';
 
@@ -21,12 +22,6 @@ const PILLARS = [
 
 export default function PhilosophySection() {
   const [sectionRef, isVisible] = useRevealOnScroll();
-
-  const handleDiscover = (e) => {
-    e.preventDefault();
-    const el = document.querySelector('#direction');
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
 
   return (
     <section
@@ -79,14 +74,10 @@ export default function PhilosophySection() {
           “Arise, awake and stop not till the goal is reached.”
         </blockquote>
 
-        <a
-          href="#direction"
-          className="sram-philosophy-link sram-touch-target"
-          onClick={handleDiscover}
-        >
+        <Link to="/about" className="sram-philosophy-link sram-touch-target">
           <span>Discover the group</span>
           <span aria-hidden="true">→</span>
-        </a>
+        </Link>
       </div>
     </section>
   );

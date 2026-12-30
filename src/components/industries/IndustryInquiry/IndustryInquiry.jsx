@@ -5,10 +5,10 @@ import './IndustryInquiry.css';
 const ACTIONS = [
   'Explore a partnership',
   'Discuss a business enquiry',
-  'Ask us anything about SRAM India Group  ',
+  'Ask us anything about SRAM India Group',
 ];
 
-export default function IndustryInquiry({ industryTitle }) {
+export default function IndustryInquiry() {
   const sectionRef = useViewportReveal();
 
   return (
@@ -26,13 +26,10 @@ export default function IndustryInquiry({ industryTitle }) {
               data-viewport-reveal="item"
               style={{ '--reveal-delay': `${index * 55}ms` }}
             >
-              <a
-                href={`mailto:info@sramindiagroup.com?subject=${encodeURIComponent(`${action} - ${industryTitle}`)}`}
-                className="sram-ind-inq-link"
-              >
+              <Link to="/contact#contact-form" className="sram-ind-inq-link">
                 <span>{action}</span>
                 <span aria-hidden="true">↗</span>
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

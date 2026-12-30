@@ -206,31 +206,15 @@
   .sram-about-time-year { font-size: clamp(82px, 23vw, 112px); }
   .sram-about-time-title { font-size: clamp(24px, 6.4vw, 30px); }
   .sram-about-time-desc { font-size: 12px; line-height: 1.5; }
-  .sram-about-time-track-label { max-width: 28ch; line-height: 1.5; }
+  .sram-about-time-track-label { line-height: 1.5; }
   .sram-about-time-stairs {
-    grid-template-columns: minmax(0, 1fr);
+    --step-rise: 16px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0;
   }
-  .sram-about-time-stairs > li { padding-top: 0; }
-  .sram-about-stair {
-    display: grid;
-    grid-template-columns: 18px minmax(0, 1fr);
-    column-gap: 12px;
-    padding: 0 0 16px;
-  }
-  .sram-about-stair-line {
-    grid-row: 1 / span 2;
-    width: 1px;
-    height: calc(100% + 16px);
-    min-height: 34px;
-    margin: 0;
-  }
-  .sram-about-time-stairs li:not(:first-child) .sram-about-stair-line::before { content: none; }
-  .sram-about-time-stairs li:last-child .sram-about-stair-line { height: 100%; }
-  .sram-about-stair[aria-pressed='true'] .sram-about-stair-line { box-shadow: none; }
-  .sram-about-stair-dot { top: 7px; left: 0; transform: translate(-50%, -50%); }
   .sram-about-stair-year,
-  .sram-about-stair-label { grid-column: 2; }
-  .sram-about-stair-year { grid-row: 1; }
-  .sram-about-stair-label { grid-row: 2; }
+  .sram-about-stair-label {
+    font-size: 9.5px;
+    line-height: 1.35;
+  }
 }

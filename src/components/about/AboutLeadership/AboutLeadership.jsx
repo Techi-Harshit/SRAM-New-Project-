@@ -106,6 +106,7 @@ export default function AboutLeadership({ groupPage }) {
 
   return (
     <section
+      id="leadership-management"
       className="sram-about-lead"
       aria-labelledby="about-leadership-heading"
       onMouseEnter={() => setHovered(true)}
@@ -116,7 +117,7 @@ export default function AboutLeadership({ groupPage }) {
       }}
     >
       <div className="sram-about-lead-inner">
-        <p className="sram-about-lead-kicker">05 / Leadership &amp; Management</p>
+        <p className="sram-about-lead-kicker">Leadership &amp; Management</p>
         <h2 id="about-leadership-heading" className="sram-about-lead-heading">
           Different perspectives. One shared direction.
         </h2>
@@ -164,7 +165,7 @@ export default function AboutLeadership({ groupPage }) {
             <h3>{activeEntry.heading}</h3>
             <p>{activeEntry.description}</p>
           </div>
-          <Link to="/companies">Explore divisional leadership ↗</Link>
+          <Link to="/#leadership">Explore divisional leadership ↗</Link>
         </div>
       </div>
     </section>

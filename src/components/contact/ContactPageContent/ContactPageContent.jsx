@@ -1,18 +1,20 @@
 import { useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { useRevealOnScroll } from '../../../hooks/useScroll';
 import './ContactPageContent.css';
 
 const TOPICS = [
-  { id: 'business', label: 'Business & partnerships' },
-  { id: 'media', label: 'Media enquiries' },
-  { id: 'investors', label: 'Investor relations' },
-  { id: 'careers', label: 'Careers & general enquiries' },
+  { id: 'business', label: 'Business & partnerships', to: '/companies' },
+  { id: 'media', label: 'Media enquiries', to: '/news' },
+  { id: 'investors', label: 'Investor relations', to: '/investors' },
+  { id: 'careers', label: 'Careers & general enquiries', to: '/careers' },
 ];
 
 const CONTACT_EMAIL = 'info@sramindiagroup.com';
 
 export default function ContactPageContent() {
-  const [selectedTopic, setSelectedTopic] = useState('');
+  const { state } = useLocation();
+  const [selectedTopic, setSelectedTopic] = useState(state?.enquirySubject ?? '');
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -111,17 +113,15 @@ export default function ContactPageContent() {
                   style={{ '--stagger': idx + 1 }}
                   className="sram-contact-topic-item sram-stagger-right"
                 >
-                  <button
-                    type="button"
+                  <Link
+                    to={topic.to}
                     className={`sram-contact-topic-btn ${isActive ? 'is-active' : ''}`}
-                    aria-pressed={isActive}
-                    onClick={() => handleTopicSelect(topic.label)}
                   >
                     <span className="sram-contact-topic-label">{topic.label}</span>
                     <span className="sram-contact-topic-arrow" aria-hidden="true">
                       ↗
                     </span>
-                  </button>
+                  </Link>
                 </li>
               );
             })}

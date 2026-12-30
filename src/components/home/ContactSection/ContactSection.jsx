@@ -1,9 +1,10 @@
+import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../../../hooks/useScroll';
 import './ContactSection.css';
 
 const CONVERSATION_PATHS = [
   { num: '01', label: 'Business & partnerships' },
-  { num: '02', label: 'Careers & talent' },
+  { num: '02', label: 'Careers & talent', to: '/careers#register-interest-panel' },
   { num: '03', label: 'General enquiries' },
 ];
 
@@ -38,8 +39,9 @@ export default function ContactSection() {
                 style={{ '--stagger': idx + 1 }}
                 className="sram-contact-item sram-stagger-right"
               >
-                <a
-                  href={`mailto:info@sramindiagroup.com?subject=${encodeURIComponent(item.label)}`}
+                <Link
+                  to={item.to ?? '/contact#contact-form'}
+                  state={item.to ? undefined : { enquirySubject: item.label }}
                   className="sram-contact-link"
                 >
                   <span className="sram-contact-num">{item.num}</span>
@@ -47,7 +49,7 @@ export default function ContactSection() {
                   <span className="sram-contact-arrow" aria-hidden="true">
                     ↗
                   </span>
-                </a>
+                </Link>
               </li>
             ))}
           </ul>

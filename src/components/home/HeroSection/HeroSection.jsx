@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import './HeroSection.css';
 
 const HERO_SLIDES = [
@@ -19,6 +20,7 @@ const HERO_SLIDES = [
     subtitle:
       'SRAM India Developers builds in India with light gauge steel framing (LGSF) and pre-engineered buildings, on an EPC model from design to completion.',
     cta: ' Explore construction services ',
+    destination: '/companies',
   },
   {
     eyebrow: 'Lead manufacturing in India ',
@@ -28,6 +30,7 @@ const HERO_SLIDES = [
     subtitle:
       'Vipul Enterprises manufactures lead ingots with 99.99% purity at its factory in Kala Amb, and SRAM India Logam handles marketing and quality control.',
     cta: 'Explore lead manufacturing ',
+    destination: '/companies',
   },
   {
     eyebrow: ' Electric mobility and clean energy ',
@@ -81,12 +84,6 @@ export default function HeroSection() {
   const slideNumber = String(activeSlide + 1).padStart(2, '0');
   const totalSlides = String(HERO_SLIDES.length).padStart(2, '0');
 
-  const handleExplore = (e) => {
-    e.preventDefault();
-    const el = document.querySelector('#businesses');
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <section className="sram-hero" aria-label="Hero">
       <img
@@ -106,10 +103,10 @@ export default function HeroSection() {
             <span>{current.titleLine2}</span>
           </h1>
           <p className="sram-hero-subtitle">{current.subtitle}</p>
-          <a href="#businesses" className="sram-hero-cta" onClick={handleExplore}>
+          <Link to={current.destination ?? '/companies'} className="sram-hero-cta">
             <span>{current.cta}</span>
             <span className="sram-hero-cta-arrow" aria-hidden="true">→</span>
-          </a>
+          </Link>
         </div>
 
         <div className="sram-hero-footer">

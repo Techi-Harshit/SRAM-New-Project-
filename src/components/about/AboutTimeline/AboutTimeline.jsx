@@ -49,7 +49,7 @@ export default function AboutTimeline() {
       aria-label="Our journey"
     >
       <div className="sram-about-time-inner">
-        <span className="sram-about-time-kicker">04 / OUR JOURNEY</span>
+        <span className="sram-about-time-kicker">OUR JOURNEY</span>
         <h2 className="sram-about-time-heading">Always moving forward.</h2>
 
         <div id="journey-details" className="sram-about-time-stage" aria-live="polite" aria-atomic="true">

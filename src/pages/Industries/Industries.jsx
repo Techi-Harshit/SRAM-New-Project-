@@ -54,7 +54,7 @@ export default function Industries() {
         onSelect={handleSelectIndustry}
       />
       <IndustryEnterprises industry={activeIndustry} />
-      <IndustryInquiry industryTitle={activeIndustry.title} />
+      <IndustryInquiry />
     </>
   );
 }
